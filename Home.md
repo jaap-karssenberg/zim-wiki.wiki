@@ -7,7 +7,20 @@ _This wiki is about zim, it is not a zim wiki itself_
 _Do **NOT** use this wiki to ask questions, we have a mailing list for that_
 
 ## Content
-....
+* Software tools:
+  * [Firefox Plugin](Firefox Plugin)
+  * [Conversion Scripts](Conversion Scripts)
+  * [Custom Tools](Custom Tools)
+* How to:
+  * [Sync Notebooks between computers](Sync Notebooks)
+  * [Use a Remote Notebook](Remote Notebooks)
+  * [Autostart zim in the system tray](autostart)
+  * Ubuntu: [Install latest zim version from PPA](Ubuntu PPA)
+  * [Configure the portable version](Configure the portable version)
+* Using zim to:
+  * [Build a Website](Build a Website)
+* New uses for zim:
+  * ...
 
 ## Other resources:
 * [Home page](http://zim-wiki.org)
