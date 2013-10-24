@@ -1,0 +1,1 @@
+When you run a notebook on e.g. a remote share drive, you may get into trouble with the notebook index. To avoid such issues, enable the "shared notebook" option either in the properties dialog, or by modifying the `notebook.zim` config file. This will tell zim to use the cache folder in your home drive to store the index instead (as determined by `XDG_CACHE_HOME`).
