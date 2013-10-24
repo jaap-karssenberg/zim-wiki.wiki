@@ -1,3 +1,5 @@
+# Zim Wiki Community Documentation
+
 This is a repository with community documentation for the zim desktop wiki.
 
 _This wiki is about zim, it is not a zim wiki itself_
