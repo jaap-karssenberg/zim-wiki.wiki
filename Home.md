@@ -28,6 +28,8 @@ _Do **NOT** use this wiki to ask questions, we have a mailing list for that_
 * New uses for zim:
   * ...
 
+_[[How to upload an image to this wiki]]_
+
 ## Other resources:
 * [Home page](http://zim-wiki.org)
 * [Application Manual](http://www.zim-wiki.org/manual/Start.html)
