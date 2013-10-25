@@ -20,8 +20,9 @@ _Do **NOT** use this wiki to ask questions, we have a mailing list for that_
   * [[Install latest zim version from PPA on Ubuntu|Ubuntu PPA]]
   * [[Configure the portable version|Configure the portable version]]
   * [[Create Tables Using Graphviz]]
+  * [[Set a dark theme and background]]
 * Using zim to:
-  * [[Build a Website|Build a Website]]
+  * [[Build a Website]]
   * [[Getting Things Done]]
   * [Store Encrypted and Synchonized passwords](http://www.glump.net/howto/desktop/encrypted-and-remotely-synced-password-list-with-zim-desktop-wiki-and-friends)
 * New uses for zim:
