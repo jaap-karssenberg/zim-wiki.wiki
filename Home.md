@@ -8,17 +8,18 @@ _Do **NOT** use this wiki to ask questions, we have a mailing list for that_
 
 ## Content
 * Software tools:
-  * [Firefox Plugin](Firefox Plugin)
-  * [Conversion Scripts](Conversion Scripts)
-  * [Custom Tools](Custom Tools)
+  * [[Firefox Plugin]]
+  * [[Conversion Scripts]]
+  * [[Custom Tools]]
+  * [[Additional plugins|Plugins]]
 * How to:
-  * [Sync Notebooks between computers](Sync Notebooks)
-  * [Use a Remote Notebook](Remote Notebooks)
-  * [Autostart zim in the system tray](autostart)
-  * Ubuntu: [Install latest zim version from PPA](Ubuntu PPA)
-  * [Configure the portable version](Configure the portable version)
+  * [[Sync Notebooks between computers|Sync Notebooks]]
+  * [[Use a Remote Notebook|Remote Notebooks]]
+  * [[Autostart zim in the system tray|autostart]]
+  * [[Install latest zim version from PPA on Ubuntu|Ubuntu PPA]]
+  * [[Configure the portable version|Configure the portable version]]
 * Using zim to:
-  * [Build a Website](Build a Website)
+  * [[Build a Website|Build a Website]]
 * New uses for zim:
   * ...
 
