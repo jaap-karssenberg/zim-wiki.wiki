@@ -18,6 +18,7 @@ _Do **NOT** use this wiki to ask questions, we have a mailing list for that_
   * [[Autostart zim in the system tray|autostart]]
   * [[Install latest zim version from PPA on Ubuntu|Ubuntu PPA]]
   * [[Configure the portable version|Configure the portable version]]
+  * [[Create Tables Using Graphviz]]
 * Using zim to:
   * [[Build a Website|Build a Website]]
   * [[Getting Things Done]]
