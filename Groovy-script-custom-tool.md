@@ -1,7 +1,4 @@
-====== What is it? ======
-
 Hi, I've created a little Groovy script which allows you to execute arbitrary Groovy code from within a zim page. Basically it parses the zim page and executes every line starting with '$'. The result is stored in a subsequent line starting with '->'. 
-**_TODO: upload images with examples_**
 
 It can be used like the arithmetic plugin but it can be used to define functions and execute much more advanced code.
 Please have a look at the examples to decide if this may be interesting for you. 
@@ -9,13 +6,13 @@ Please have a look at the examples to decide if this may be interesting for you.
 ## Examples
 
 ### Example I
-![Example I](groovy1.png)
+![Example I](images/groovy1.png)
 
 ### Example II
-![Example II](groovy2.png)
+![Example II](images/groovy2.png)
 
 ### Example III
-![Example III](groovy3.png)
+![Example III](images/groovy3.png)
 
 ## Script Source Code
 This is the complete source code of the required program:
