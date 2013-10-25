@@ -38,11 +38,9 @@ Content of a saved ZIM page:
 
 Output of this custom tool script:
 
-**_TODO: upload image to show here_**
-![](mindmap_formatted.png)
+![](images/mindmap_formatted.png)
 
-Detailed installation guide of the custom tool including the script file can be downloaded here:
-[](zim_mindmap_installation_guide.zip)
+Script file:
 
 ```python
 #!/usr/bin/python
