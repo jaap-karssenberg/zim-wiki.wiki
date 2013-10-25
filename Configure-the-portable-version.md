@@ -1,3 +1,7 @@
+## Theme and colors
+
+See [[Set a dark theme and background]]
+
 ## Language
 
 Zim runs in English by default. When do you want another language you have two options:
