@@ -20,6 +20,7 @@ _Do **NOT** use this wiki to ask questions, we have a mailing list for that_
   * [[Configure the portable version|Configure the portable version]]
 * Using zim to:
   * [[Build a Website|Build a Website]]
+  * [[Getting Things Done]]
 * New uses for zim:
   * ...
 
