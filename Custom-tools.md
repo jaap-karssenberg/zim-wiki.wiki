@@ -5,8 +5,8 @@ To define a custom tool go to _Tools_ -> _Custom Tools_ in the menu.
 
 ## Custom tools
 
+* Generates a “mindmap” out of indented text in a zim page: [[text2mindmap custom tool]]
+* Remove the manual line breaks of simple text emails: [[remove line breaks custom tool]]
 * Archive websites linked from your notebook: [[Zim Archivist Custom tool]]
 * Move unfinished tasks in the Calendar namespace to the next day: [[Calendar tasks to tomorrow Custom tool]]
-* Generates a “mindmap” out of indented text in a zim page: [[text2mindmap custom tool]]
-
 
