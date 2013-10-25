@@ -15,6 +15,7 @@ _Do **NOT** use this wiki to ask questions, we have a mailing list for that_
 * How to:
   * [[Sync Notebooks between computers|Sync Notebooks]]
   * [[Use a Remote Notebook|Remote Notebooks]]
+  * [[Store notebooks in an encrypted folder]]
   * [[Autostart zim in the system tray|autostart]]
   * [[Install latest zim version from PPA on Ubuntu|Ubuntu PPA]]
   * [[Configure the portable version|Configure the portable version]]
