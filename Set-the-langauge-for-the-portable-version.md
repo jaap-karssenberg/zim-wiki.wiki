@@ -1,0 +1,1 @@
+The language is determined by the ``LANG`` environment variable. See [[Configure environment variables]] for information how to set this variable for the portable version.
