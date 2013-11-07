@@ -2,7 +2,7 @@ Environment variables contain basic information about the system and are used to
 
 ## Evironment variables
 
-* ``LANG``, ``LANGUAGE``: defines the language used by language code, see below
+* ``LANGUAGE``: defines the language used by language code, see below
 * ``HOME``: defines the home folder, all other paths starting with ``~/`` refer to this folder
 * ``USER``: define the user name
 
