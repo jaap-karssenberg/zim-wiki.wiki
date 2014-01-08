@@ -40,6 +40,15 @@ How? We could define a keyword like "Project: ..." and parse that if it appears 
 
 For interface it may fit in a tabbed interface design for the tasklist to have a projects tab. Or allow to configure per tab whether it should be a treeview or a listview. Or allow toggle per tab. Try out what works best.
 
+### Nesting sub tasks
+
+In addition tasks may have sub tasks that live on a separate (sub)page. E.g. highlevel tasks are listed on the project page, then detailed out in sub-pages.
+
+In this case it would be nice to link to the sub-page. So new feature to make all tasks in sub-page sub-tasks of referring line item in the parent page.
+
+_Also this would be a good intermediate step before full project support._
+
+
 ## Need support for "tickler" file
 
 Current way to have a tickler file could be to use e.g. the journal page as your tickler file for the day / week / month. Write stuff on future pages to set a reminder for when you get there.
