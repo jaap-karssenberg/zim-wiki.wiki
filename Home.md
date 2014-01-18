@@ -21,6 +21,7 @@ _Do **NOT** use this wiki to ask questions, we have a mailing list for that_
   * [[Set the langauge for the portable version]]
   * [[Create Tables Using Graphviz]]
   * [[Set a dark theme and background]]
+  * [[Use R Markdown formatting]]
 * Using zim to:
   * [[Build a Website]]
   * [[Getting Things Done]]
