@@ -1,4 +1,4 @@
-== How to use R Markdown as the default format of text inside Zim == 
+### How to use R Markdown as the default format of text inside Zim
 
 This document/page is a short-term project for this community. 
 
