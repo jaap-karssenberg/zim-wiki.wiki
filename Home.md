@@ -21,13 +21,14 @@ _Do **NOT** use this wiki to ask questions, we have a mailing list for that_
   * [[Set the langauge for the portable version]]
   * [[Create Tables Using Graphviz]]
   * [[Set a dark theme and background]]
-  * [[Use R Markdown formatting]]
 * Using zim to:
   * [[Build a Website]]
   * [[Getting Things Done]]
   * [Store Encrypted and Synchonized passwords](http://www.glump.net/howto/desktop/encrypted-and-remotely-synced-password-list-with-zim-desktop-wiki-and-friends)
 * New uses for zim:
   * ...
+* Discussion
+  * [[Use R Markdown formatting]]
 
 _[[How to upload an image to this wiki]]_
 
