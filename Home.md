@@ -4,7 +4,7 @@ This is a repository with community documentation for the zim desktop wiki.
 
 _This wiki is about zim, it is not a zim wiki itself_
 
-_Do **NOT** use this wiki to ask questions, we have a mailing list for that_
+_Do **NOT** use this wiki to ask questions, we have a [mailing list](https://launchpad.net/~zim-wiki) for that_
 
 ## Content
 * Software tools:
