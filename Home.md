@@ -25,8 +25,10 @@ _Do **NOT** use this wiki to ask questions, we have a [mailing list](https://lau
   * [[Build a Website]]
   * [[Getting Things Done]]
   * [Store Encrypted and Synchonized passwords](http://www.glump.net/howto/desktop/encrypted-and-remotely-synced-password-list-with-zim-desktop-wiki-and-friends)
+
 * New uses for zim:
-  * ...
+  * [[QDA Analysis]]
+
 * Discussion
   * [[Use R Markdown formatting]]
 
