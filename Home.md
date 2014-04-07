@@ -39,4 +39,4 @@ _[[How to upload an image to this wiki]]_
 * [Application Manual](http://www.zim-wiki.org/manual/Start.html)
 * [Bug tracker](https://bugs.launchpad.net/zim/)
 * [Source code repository](https://code.launchpad.net/zim)
-* Channel `#zim-wiki` on [Freenode](http://www.freenode.net/) (Access from your web browser at https://webchat.freenode.net/?channels=%23zim-wiki .)
+* Channel `#zim-wiki` on [Freenode](http://www.freenode.net/) IRC network. (Access from your web browser at https://webchat.freenode.net/?channels=%23zim-wiki .)
