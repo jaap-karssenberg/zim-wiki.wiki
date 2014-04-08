@@ -18,7 +18,7 @@ _Do **NOT** use this wiki to ask questions, we have a [mailing list](https://lau
   * [[Store notebooks in an encrypted folder]]
   * [[Autostart zim in the system tray|autostart]]
   * [[Install latest zim version from PPA on Ubuntu|Ubuntu PPA]]
-  * [[Set the langauge for the portable version]]
+  * [[Set the language for the portable version]]
   * [[Create Tables Using Graphviz]]
   * [[Set a dark theme and background]]
 * Using zim to:
