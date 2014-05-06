@@ -10,4 +10,5 @@ To define a custom tool go to _Tools_ -> _Custom Tools_ in the menu.
 * Archive websites linked from your notebook: [[Zim Archivist Custom tool]]
 * Move unfinished tasks in the Calendar namespace to the next day: [[Calendar tasks to tomorrow Custom tool]]
 * Execute Groovy script in a zim page: [[Groovy script custom tool]]
+* Count words in all pages of a branch of the Notebook, useful for Novel writer: [count_word.sh custom tool](https://github.com/Sylvain303/zim-wiki/tree/master/custom_tools/count_words)
 
