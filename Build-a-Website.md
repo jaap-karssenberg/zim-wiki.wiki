@@ -27,6 +27,17 @@ Put whatever text and images you want in your Zim notebook in the `src` folder. 
 
 To publish your web site, just upload the contents of the `build` folder to your hosting provider.
 
+## Project Folder Layout
+
+    foo
+    ├── build
+    │   └── (HTML files)
+    ├── src
+    │   └── (Zim notebook files)
+    └── scripts
+        ├── build.sh (for Unix operating systems)
+        └── build.cmd (for Windows)
+
 ## Alternate Build Script for Windows
 
 If you're using Windows, you should use this batch file `build.cmd` in the `scripts` folder instead of `build.sh` from above:
