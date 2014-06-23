@@ -14,7 +14,7 @@ You can use Zim to create a web site. Here is one simple way to do it:
         
         mkdir -p build
         cd build
-        [ -e index.html ] && rm -rf *
+        [ -e _resources ] && rm -rf *
         cd ..
         zim --export \
           --format=html --template=Print \
@@ -29,4 +29,22 @@ To publish your web site, just upload the contents of the `build` folder to your
 
 ## Alternate Build Script for Windows
 
-(TODO)
+If you're using Windows, you should use this batch file `build.cmd` in the `scripts` folder instead of `build.sh` from above:
+
+    @echo off
+    
+    set ZIM=C:\Program Files (x86)\Zim Desktop Wiki\zim.exe
+    if not exist "%ZIM%" set ZIM=C:\Program Files\Zim Desktop Wiki\zim.exe
+    if not exist "%ZIM%" set ZIM=zim.exe
+    
+    cd /d "%~dp0"\
+    cd ..
+    
+    mkdir build 2>NUL
+    cd build
+    if exist _resources del /s /q *.* >NUL
+    cd ..
+    "%ZIM%" --export ^
+      --format=html --template=Print ^
+      --output=./build --index-page=sitemap ^
+      src
