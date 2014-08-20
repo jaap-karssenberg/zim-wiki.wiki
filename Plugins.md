@@ -6,3 +6,7 @@ Best resource to start is the "HACKING" notebook in the zim source code. Also pl
 ## Extra plugins
 
 * [[Bookmarks Plugin]]
+
+* [[Due date Plugin]]
+
+* [[Autocompletion Plugin]]
