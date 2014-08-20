@@ -9,6 +9,7 @@ Value add is:
  - quicker access to due date
  - add x days to due date (see configuration)
 
+Click this link and save the page as a file (duedate.py) into the plugins folder of Zim Wiki
 
 [Due date plugin for ZimWiki Version 0.60](https://bugs.launchpad.net/zim/+bug/1348687/+attachment/4162809/+files/duedate.py)
 
