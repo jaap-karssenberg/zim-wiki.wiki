@@ -10,3 +10,5 @@ Best resource to start is the "HACKING" notebook in the zim source code. Also pl
 * [[Due date Plugin]]
 
 * [[Autocompletion Plugin]]
+
+* [[Search tagged pages]]
