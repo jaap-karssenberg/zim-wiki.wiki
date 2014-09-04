@@ -7,11 +7,12 @@ _This wiki is about zim, it is not a zim wiki itself_
 _Do **NOT** use this wiki to ask questions, we have a [mailing list](https://launchpad.net/~zim-wiki) for that_
 
 ## Content
-* Software tools:
+* Third party add-ons and tools:
   * [[Firefox Plugin]]
   * [[Conversion Scripts]]
   * [[Custom Tools]]
   * [[Additional plugins|Plugins]]
+  * [[Additional templates|Templates]]
 * How to:
   * [[Sync Notebooks between computers|Sync Notebooks]]
   * [[Use a Remote Notebook|Remote Notebooks]]
