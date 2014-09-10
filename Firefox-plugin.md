@@ -2,7 +2,7 @@ At this moment there are two firefox plugins for zim. Both allow selections of w
 
 
 ## zim clip
-**Website:** http://omacronides.com/projets/ff-zim-clip/
+**Website:** http://omacronides.com/projets/ff-zim-clip/ [[currently offline]]
 
 ## zim capture
 
