@@ -2,10 +2,10 @@ At this moment there are two firefox plugins for zim. Both allow selections of w
 
 
 ## zim clip
-**Website:** http://omacronides.com/projets/ff-zim-clip/ [[currently offline]]
+**Website:** http://omacronides.com/projets/ff-zim-clip/ 
 
 ## zim capture
 
-**Website:** http://michael.mulqueen.me.uk/projects/zimcapture/   [[currently not available]]
+**Website:** http://michael.mulqueen.me.uk/projects/zimcapture/ 
 
 **Launchpad project page:** https://launchpad.net/zimcapture
