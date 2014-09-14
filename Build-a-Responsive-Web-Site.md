@@ -2,7 +2,7 @@ You can use John Marks' [Eight-Five-Zero](https://github.com/jrm4/Eight-Five-Zer
 
 * Live example: [John's web site](http://jrm4.com/)
 
-The [Eight-Five-Zero-C](https://github.com/ecodiv/Eight-Five-Zero-C) is an adapted version of John Marks' template. The main difference is that it adds a collapsible navigation menu
+The [Ecodiv-responsive](https://github.com/ecodiv/Ecodiv-responsive) offers another example (originally based on John Marks' template). It renders a layout that adapts to the screen size of your device and includes a collapsible navigation menu at the left (large screens) or on top (small screens).
 
 * Live example: [Online data sources](http://ecodiv.org/swp/test2/Home.html)
 
