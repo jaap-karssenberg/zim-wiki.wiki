@@ -4,7 +4,7 @@ A template for exporting content from the Zim program as a website. It is design
 ### Ecodiv-responsive
 Template to export your Zim notebook as a responsive/adaptive website that can be viewed in desktop and mobile devices alike. You can find more information or download the template on this [github page](https://github.com/ecodiv/Ecodiv-responsive).  
 
-<a href="http://ecodiv.org/files/8814/1068/4774/screenshot_Ecodiv-responsive_on_Desktop_-_open_menu.png"><img src="http://ecodiv.org/files/8814/1068/4774/screenshot_Ecodiv-responsive_on_Desktop_-_open_menu.png" height=250></a>
+<a href="http://ecodiv.org/files/8814/1068/4774/screenshot_Ecodiv-responsive_on_Desktop_-_open_menu.png"><img src="http://ecodiv.org/files/8814/1068/4774/screenshot_Ecodiv-responsive_on_Desktop_-_open_menu.png" height=250></a>  
 <a href="http://ecodiv.org/files/7614/1068/4770/screenshot_Ecodiv-responsive_on_Desktop_-_closed_menu.png"><img src="http://ecodiv.org/files/7614/1068/4770/screenshot_Ecodiv-responsive_on_Desktop_-_closed_menu.png" height=250></a>  
 _Screenshot of a webpage generated with the Ecodiv-responsive template viewed on the desktop, with the navigation menu closed and open. Click on the image to enlarge_
 
