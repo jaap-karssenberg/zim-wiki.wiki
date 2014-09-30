@@ -4,7 +4,7 @@ The TreeMap plugin is a transformed version of the custom tool [Text2mindmap-cus
 * The solution is an alternative to online service http://www.text2mindmap.com/.
 * The main inspiration and a basic algorithm came from http://blog.ynema.com/?p=192.
 
-The only drawback is an inaccessibility allowing the image resizing.
+The only drawback of the plugin over the custom tool is an inaccessibility allowing the image resizing.
 
 ```
 Seasons
