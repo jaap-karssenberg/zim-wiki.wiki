@@ -19,7 +19,8 @@ goto :eof
 */;
 
 filename = WScript.Arguments(0);
-shell = WScript.CreateObject("WScript.Shell");
+shell = WScript.CreateObject('WScript.Shell');
+fs = WScript.CreateObject('Scripting.FileSystemObject');
 
 if(isZimFile(filename)) {
     shell.Run(zimExecutable() + ' "' + filename + '"');
@@ -27,10 +28,9 @@ if(isZimFile(filename)) {
     shell.Run('wordpad.exe "' + filename + '"');
 }
 
-/** Does the specified file contain Content-Type header saying "text/x-zim-wiki"? */
+/** Doe the specified file contain Content-Type header saying "text/x-zim-wiki"? */
 function isZimFile(filename) {
     var FOR_READING = 1;
-    var fs = WScript.CreateObject("Scripting.FileSystemObject");
     var ts = fs.GetFile(filename).OpenAsTextStream(FOR_READING);
     var value = ts.ReadLine();
     ts.Close();
@@ -39,24 +39,22 @@ function isZimFile(filename) {
 
 /** Get path of launcher script or zim.exe */
 function zimExecutable() {
-    var fs = WScript.CreateObject("Scripting.FileSystemObject");
-
     // Is there a zim-launcher.vbs in the same folder as txt-zim-launcher.cmd?
     var launcher = WScript.ScriptFullName.replace(/(\\)([^\\"]+)("?)$/, '$1zim-launcher.vbs$3');
     if(fs.FileExists(launcher)) {
-        return 'wscript.exe "' + launcher + '"';
+        return 'wscript.exe ' + launcher;
     }
 
     // Look for zim.exe in "Program Files (x86)" and "Program Files"
-    launcher = 'C:\Program Files (x86)\Zim Desktop Wiki\zim.exe';
+    launcher = 'C:\\Program Files (x86)\\Zim Desktop Wiki\\zim.exe';
     if(fs.FileExists(launcher)) {
         return '"' + launcher + "'";
     }
-    launcher = 'C:\Program Files\Zim Desktop Wiki\zim.exe';
+    launcher = 'C:\\Program Files\\Zim Desktop Wiki\\zim.exe';
     if(fs.FileExists(launcher)) {
         return '"' + launcher + "'";
     }
-	
+    
     // Assume zim.exe is in $PATH somewhere
     return 'zim.exe';
 }
