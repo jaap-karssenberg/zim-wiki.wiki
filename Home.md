@@ -25,6 +25,7 @@ _Do **NOT** use this wiki to ask questions, we have a [mailing list](https://lau
   * [[Set a dark theme and background]]
   * [[Install spell checking on windows]]
   * [[Install on OS X using Platypus]]
+  * [[Launch .txt File In Windows Using Zim or WordPad]]
 * Using zim to:
   * [[Build a Website]]
   * [[Build a Responsive Web Site]]
