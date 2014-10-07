@@ -2,14 +2,12 @@
 
 To install the script, save it as `txt-zim-launcher.cmd` in your `%USERPROFILE%/bin` folder (or anywhere else you wish). Then browse to anywhere you have a `.txt` file in Windows Explorer, select "Open With..." and associate `.txt` files with the new `txt-zim-launcher.cmd` script.
 
-If the Zim content type is detected, the script the first item it finds in this list and send the specified `.txt` file to it:
+If the Zim content type is not detected, the file is sent to WordPad. Else, if it is a Zim file, the script the first item it finds in this list and send the specified `.txt` file to it:
 
 1. `zim-launcher.vbs` in the same folder as the first script
 2. `C:\Program Files (x86)\Zim Desktop Wiki\zim.exe`
 3. `C:\Program Files\Zim Desktop Wiki\zim.exe`
-4. `zim.exe` (assumed to be in `%PATH%`.
-
-(Otherwise, WordPad is used.)
+4. `zim.exe` (assumed to be in `%PATH%`).
 
 Here is the script:
 
