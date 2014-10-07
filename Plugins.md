@@ -12,3 +12,5 @@ Best resource to start is the "HACKING" notebook in the zim source code. Also pl
 * [[Autocompletion Plugin]]
 
 * [[Search tagged pages]]
+
+* [[Mendeley Plugin]]
