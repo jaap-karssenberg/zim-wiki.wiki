@@ -18,6 +18,11 @@ start "" wscript //nologo //E:jscript "%~f0" %*
 goto :eof
 */;
 
+/***********************************************************************
+BE SURE TO NAME THIS FILE ENDING WITH ".cmd" or else Windows won't want
+to use it as a default program for a file type in Windows Explorer!
+***********************************************************************/
+
 filename = WScript.Arguments(0);
 shell = WScript.CreateObject('WScript.Shell');
 fs = WScript.CreateObject('Scripting.FileSystemObject');
