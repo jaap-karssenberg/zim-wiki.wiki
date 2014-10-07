@@ -19,8 +19,8 @@ goto :eof
 */;
 
 /***********************************************************************
-BE SURE TO NAME THIS FILE ENDING WITH ".cmd" or else Windows won't want
-to use it as a default program for a file type in Windows Explorer!
+BE SURE TO NAME THIS FILE ENDING WITH ".cmd" or else Windows Explorer
+won't want to use it as a default program for a file type.
 ***********************************************************************/
 
 filename = WScript.Arguments(0);
