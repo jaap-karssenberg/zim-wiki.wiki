@@ -6,4 +6,6 @@ The plugin can be found at http://github.com/grahamrow/zim-mendeley-plugin, and 
 
 `git clone https://github.com/grahamrow/zim-mendeley-plugin.git`
 
-within the Zim plugin directory. Authored by [Graham Rowlands](http://www.grahamerowlands.com). Mendeley API code is taken from their Open Office plugin code under the Educational Community License, Version 1.0.
+within the Zim plugin directory. Citations may be inserted from the "Insert" menu, or by using the default SHIFT+CTRL+C key-binding. Bibliographies can be generated using the "Insert Mendeley Bibliography" option in the "Tools" menu.
+
+Authored by [Graham Rowlands](http://www.grahamerowlands.com). Mendeley API code is taken from their Open Office plugin code under the Educational Community License, Version 1.0.
