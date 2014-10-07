@@ -27,7 +27,7 @@ if(isZimFile(filename)) {
     shell.Run('wordpad.exe "' + filename + '"');
 }
 
-/** Doe the specified file contain Content-Type header saying "text/x-zim-wiki"? */
+/** Does the specified file contain Content-Type header saying "text/x-zim-wiki"? */
 function isZimFile(filename) {
     var FOR_READING = 1;
     var fs = WScript.CreateObject("Scripting.FileSystemObject");
