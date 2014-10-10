@@ -47,7 +47,7 @@ function zimExecutable() {
     // Is there a zim-launcher.vbs in the same folder as txt-zim-launcher.cmd?
     var launcher = WScript.ScriptFullName.replace(/(\\)([^\\"]+)("?)$/, '$1zim-launcher.vbs$3');
     if(fs.FileExists(launcher)) {
-        return 'wscript.exe "' + launcher + '"';
+        return 'wscript.exe ' + launcher;
     }
 
     // Look for zim.exe in "Program Files (x86)" and "Program Files"
