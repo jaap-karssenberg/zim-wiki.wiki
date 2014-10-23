@@ -24,6 +24,7 @@ _Do **NOT** use this wiki to ask questions, we have a [mailing list](https://lau
   * [[Create a table using LibreOffice, OpenOffice or Excel]]
   * [[Set a dark theme and background]]
   * [[Install spell checking on windows]]
+  * [[Install gtksourceview2 on Windows and Linux for Source View plugin]]
   * [[Install on OS X using Platypus]]
   * [[Launch .txt File In Windows Using Zim or WordPad]]
 * Using zim to:
