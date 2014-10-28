@@ -14,3 +14,5 @@ Best resource to start is the "HACKING" notebook in the zim source code. Also pl
 * [[Search tagged pages]]
 
 * [[Mendeley Plugin]]
+
+* [[TreeMap Plugin (converted-Text2mindmap-custom-tool)]]
