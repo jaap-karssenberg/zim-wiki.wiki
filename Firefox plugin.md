@@ -6,6 +6,4 @@ At this moment there are two firefox plugins for zim. Both allow selections of w
 
 ## zim capture
 
-**Website:** http://michael.mulqueen.me.uk/projects/zimcapture/ 
-
 **Launchpad project page:** https://launchpad.net/zimcapture
