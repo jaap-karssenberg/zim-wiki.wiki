@@ -48,4 +48,3 @@ _[[How to upload an image to this wiki]]_
 * [Bug tracker](https://bugs.launchpad.net/zim/)
 * [Source code repository](https://code.launchpad.net/zim)
 * Channel `#zim-wiki` on [Freenode](http://www.freenode.net/) IRC network. (Access from your web browser at https://webchat.freenode.net/?channels=%23zim-wiki .)
-* [iphone application development company](http://articlepdq.com/computers/software/starting-an-app-business/)
