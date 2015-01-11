@@ -58,7 +58,7 @@ Please note that _unison_ has very many options and you are advised to read the 
 If you have completed this action on the first of your machines you should wait for a period of time (worst case at least 30 minutes to allow the cronjob to fire) for these files and folders to upload to the CLOUD.  This time period is dependent upon how many files and folders/sub-folders you have and the speed of your internet connection.  I'm often on a 3g network and would normally allow 20 minutes + time-to-next-cronjob for an initial synchronization.
 
 ### From within Windows
-Anybody know how this is done?  Please add to the wiki.
+In a Windows environment one can use git and tortoise-git to syncronise the wiki via git.
 
 ### From within Mac OS X
 Anybody know how this is done?  Please add to the wiki.
