@@ -1,6 +1,3 @@
-zim-plugin-cryptselection
-=========================
-
 A plugin for Zim-Wiki_ which encrypts the current selection, replacing plaintext 
 in a ZIM page by its encrypted representation. 
 
