@@ -1,11 +1,11 @@
-This plugin gives you a keyboard shortcut "<ctrl>." (Control key + Period key) to add a due date to a task.
+This plugin gives you a keyboard shortcut (Control key + Period key) to add a due date to a task.
 The format is:
 
 example:
 () I need to install this plugin in ZimWiki [d:2015-02-26]
 
 You can change the format within the dates.list file. The dates.list file can be accessed via
-the date function and the keyboard shortcut <ctrl>D (Control key + D key). Standard is [d: %Y-%m-%d]
+the date function and the keyboard shortcut (Control key + D key). Standard is [d: %Y-%m-%d]
 
 Value add is:
  - quicker access to due date
