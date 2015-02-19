@@ -4,3 +4,5 @@ Currently the activation is set to ALT + Q, as the Windows version does not work
 Click this link and save the page as a file (autocompletion.py) into the plugins folder of Zim Wiki
 
 [Auto Completion Plugin](https://bugs.launchpad.net/zim/+bug/1322201/+attachment/4173012/+files/autocompletion.py)
+
+Within Windows, the plugins folder is here (Zim Version > 0.62): %appdata% and then \Roaming\zim\data\zim\plugins
