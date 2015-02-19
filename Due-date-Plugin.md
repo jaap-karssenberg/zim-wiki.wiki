@@ -4,7 +4,7 @@ Example:
 () I need to install this plugin in ZimWiki [d:2015-02-26]
 
 You can change the format within the dates.list file. The dates.list file can be accessed via
-the date function and the keyboard shortcut (Control key + D key).
+the date function and the keyboard shortcut (Control key + D key).<br>
 Standard is [d: %Y-%m-%d]
 
 Value add of the due date plugin:
