@@ -1,4 +1,4 @@
-This plugin gives you a keyboard shortcut <ctrl>. (Control key + Period key) to add a due date to a task.
+This plugin gives you a keyboard shortcut "<ctrl>." (Control key + Period key) to add a due date to a task.
 The format is:
 
 example:
