@@ -7,7 +7,7 @@ You can change the format within the dates.list file. The dates.list file can be
 the date function and the keyboard shortcut (Control key + D key).
 Standard is [d: %Y-%m-%d]
 
-Value add is:
+Value add of the due date plugin:
  - quicker access to due date
  - add x days to due date (number of days to be added can be changed within the plugin configuration)
 
