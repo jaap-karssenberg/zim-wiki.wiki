@@ -13,6 +13,7 @@ See mailing list thread for request for comments and discussion: https://lists.l
 
 ## Requirements
 
+* Store custom sorting in notebook per section
 * Track custom sorting in index in addition to alphabetical sequence and creation & modification times
 * Allow different views of the same structure with different sorting
 * Allow plugins to set the custom sorting
