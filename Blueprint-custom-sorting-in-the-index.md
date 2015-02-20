@@ -29,4 +29,4 @@ See mailing list thread for request for comments and discussion: https://lists.l
 * Decide which widget does what
   * E.g. for pages "pinned" on top, use a separate widget with favorites?
   * Should index pane offer all views, or just one sorting ?
-    * Alternative views could be implemented as separate widgets - e.g. email reader style pane
+    * Alternative views could be implemented as separate widgets - e.g. email reader style pane - in that case sorting "view" is taken care of by clicking the column headers
