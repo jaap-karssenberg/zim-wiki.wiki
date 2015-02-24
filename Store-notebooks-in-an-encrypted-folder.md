@@ -51,6 +51,6 @@ encfswrapper can be used to automate the process of mounting an encfs folder whe
 
 ##Truecrypt Method with Cloud Synchronization
 
-There is an interesting solution using Truecrypt and Dropbox. Your notebook can be encrypted inside a truecrypt container and that container can be synchronized over the cloud using Dropbox. The catch here is that when you open the container and make changes to your notebooka and close it again, Dropbox wouldn't synchronize the whole container, only the bits that've changed. 
+There is an interesting solution using Truecrypt and Dropbox. Your notebook can be encrypted inside a truecrypt container and that container can be synchronized over the cloud using Dropbox. The catch here is that when you open the container and make changes to your notebook and close it again, Dropbox wouldn't synchronize the whole container, only the bits that've changed. 
 
 Here is an automated solution for that in Linux : http://dotpad.blogspot.in/2012/12/zim-with-truecrypt-and-dropbox-my-final.html
