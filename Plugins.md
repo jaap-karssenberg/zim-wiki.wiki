@@ -15,6 +15,8 @@ Most plugins listed below need to be manually copied to the Zim plugins folder. 
 
 * [[Search tagged pages]]
 
+* [[Tasklist-plugin-with-tag-autocompletion]]
+
 * [[Mendeley Plugin]]
 
 * [[TreeMap Plugin (converted-Text2mindmap-custom-tool)]]
