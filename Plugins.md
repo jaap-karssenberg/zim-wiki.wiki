@@ -15,7 +15,7 @@ Most plugins listed below need to be manually copied to the Zim plugins folder. 
 
 * [[Search tagged pages]]
 
-* [[Tasklist-plugin-with-tag-autocompletion]]
+* [[Tasklist plugin with tag autocompletion]]
 
 * [[Mendeley Plugin]]
 
