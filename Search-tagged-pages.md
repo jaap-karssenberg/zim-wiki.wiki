@@ -5,6 +5,7 @@ a full text search possibility.
 
 [Search tagged pages request]
 (https://bugs.launchpad.net/zim/+bug/1363184)
+
 [Search tagged pages for Zim >0.61]
 (https://bugs.launchpad.net/zim/+bug/1363184/+attachment/4192661/+files/search_tagged_pages_z061.py)
 
