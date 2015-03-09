@@ -5,3 +5,5 @@ a full text search possibility.
 
 [Search tagged pages]
 (https://bugs.launchpad.net/zim/+bug/1363184)
+
+Within Windows, the plugins folder is here (Zim Version > 0.62): %appdata% and then \Roaming\zim\data\zim\plugins
