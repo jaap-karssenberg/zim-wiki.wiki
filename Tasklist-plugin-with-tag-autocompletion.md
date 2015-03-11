@@ -1,4 +1,4 @@
-# tasklist plugin
+# tasklist plugin with tag autocompletion
 
 I added an extra tag entry field with auto completion into the tasklist plugin which makes it easier to select tags.
 
