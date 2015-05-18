@@ -6,3 +6,5 @@ Click this link and save the page as a file (autocompletion.py) into the plugins
 [Auto Completion Plugin](https://bugs.launchpad.net/zim/+bug/1322201/+attachment/4173012/+files/autocompletion.py)
 
 Within Windows, the plugins folder is here (Zim Version > 0.62): %appdata% and then \Roaming\zim\data\zim\plugins
+
+[go back](https://github.com/jaap-karssenberg/zim-wiki/wiki/Plugins)
