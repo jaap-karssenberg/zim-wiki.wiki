@@ -20,3 +20,4 @@ Click this link and save the page as a file (duedate.py) into the plugins folder
 Within Windows, the plugins folder is here (Zim Version > 0.62):
 %appdata% and then \Roaming\zim\data\zim\plugins
 
+[go back](https://github.com/jaap-karssenberg/zim-wiki/wiki/Plugins)
