@@ -10,3 +10,5 @@ a full text search possibility.
 (https://bugs.launchpad.net/zim/+bug/1363184/+attachment/4192661/+files/search_tagged_pages_z061.py)
 
 Within Windows, the plugins folder is here (Zim Version > 0.62): %appdata% and then \Roaming\zim\data\zim\plugins
+
+[go back](https://github.com/jaap-karssenberg/zim-wiki/wiki/Plugins)
