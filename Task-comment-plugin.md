@@ -21,9 +21,7 @@ Examples:
 
 Click this link and save the page as a file (taskcomment.py) into the plugins folder of Zim Wiki
 
-[Due date plugin for ZimWiki Version 0.60](https://bugs.launchpad.net/zim/+bug/1348687/+attachment/4162809/+files/duedate.py)
-
-[Due date plugin for ZimWiki Version 0.62](https://bugs.launchpad.net/zim/+bug/1457558/+attachment/4401850/+files/taskcomment.py)
+[Task comment plugin](https://bugs.launchpad.net/zim/+bug/1348687/+attachment/4162809/+files/duedate.py)
 
 Within Windows, the plugins folder is here (Zim Version > 0.62):
 %appdata% and then \Roaming\zim\data\zim\plugins
