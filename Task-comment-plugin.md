@@ -11,9 +11,11 @@ Value add is:
 Examples:
 
 [ ] I really need to bring my plugins into a single branch [d:2015-06-30] @Murat !!!
+
                 [comment: [2015-05-21]> Need to respond to Jaaps email]
 
 [x] Finalize my task comment plugin [d:2015-05-21] @Murat !!!
+
                 [comment: [2015-05-21]> Implemented the cursor to move inside the brackets for easier typing]
 
 
