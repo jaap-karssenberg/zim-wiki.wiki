@@ -1,4 +1,4 @@
-This plugin provides a task comment field for a task attached to <ctrl> + <shift> + >
+This plugin provides a task comment field for a task attached to ctrl + shift + >
 (see tools menu)
 
 Either configure your format in preferences or re-uses the date format within the dates.list file maintained by the date function <ctrl>D.
