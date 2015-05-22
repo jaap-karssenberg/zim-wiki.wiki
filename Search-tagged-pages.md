@@ -3,9 +3,7 @@ If you try to find any information within your notes, you usually look for a tag
 This plugin gives you an additional interface with a tag search (with auto completion) and a tag cloud with
 a full text search possibility.
 
-Update V1.11:
-
-Added following Use Case:
+**Update V1.11 - Added following Use Case:**
  * You want to link pages within your current page which have a topic in common. As you have tagged these pages with the same tag, you can use the tag to identify these pages.
 
 So instead of searching through your pages and manually adding the dedicated pages as links you can use this plugin and downselect all pages according to given tags and paste the result into the current page.
