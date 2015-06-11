@@ -1,3 +1,8 @@
+*********************************************************
+See the [ManageThemes Plugin](https://github.com/jaap-karssenberg/zim-wiki/wiki/Manage-themes-(Windows-Version-of-Zim)) which helps you do this via a nice gui.
+
+********************************************************
+
 The background colour of the main text window is set by the GTK theme, for a dark background something like Nodoka-Midnight works nicely. If you are on linux hopefully you already know how to do this.
 
 ## Instructions for Windows Portable edition
