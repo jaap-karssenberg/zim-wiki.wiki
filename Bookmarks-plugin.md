@@ -3,7 +3,7 @@ Configuration takes place in the plugin itself, so user has to copy a present lo
 These bookmarks are accessible from a menu "Go" and by key-bindings (Alt+[0-9]).
 
 **Note:**
-This plugin no longer works in ZIM 0.62, at least in Windows 7
+This plugin no longer works in ZIM 0.62, at least in Windows 7. 
 For similar functionality, one option is using the Tags plugin that comes included with ZIM - and then use a tag such as @bookmark - tagged pages will show in the Left Panel (other options are also available)
 
 Folder to install custom plugins (.py files) in windows: %APPDATA%\zim\data\zim\plugins\
