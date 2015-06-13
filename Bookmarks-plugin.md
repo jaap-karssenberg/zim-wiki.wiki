@@ -2,11 +2,11 @@ This plugin targets fast access to 10 configurable bookmarks.
 Configuration takes place in the plugin itself, so user has to copy a present location of a page and paste it in the configuration to a corresponding bookmark number.
 These bookmarks are accessible from a menu "Go" and by key-bindings (Alt+[0-9]).
 
-** Note: this plugin no longer works in ZIM 0.62, at least in Windows 7
-**       for similar functionality, one option is using the Tags plugin that comes included
-**       then use a tag such as @bookmark - tagged pages will show in the Left Panel (other options
-**       are also available)
-** Note: folder to install custom plugins (.py files) in windows: %APPDATA%\zim\data\zim\plugins\
+**Note:**
+This plugin no longer works in ZIM 0.62, at least in Windows 7
+For similar functionality, one option is using the Tags plugin that comes included with ZIM - and then use a tag such as @bookmark - tagged pages will show in the Left Panel (other options are also available)
+
+Folder to install custom plugins (.py files) in windows: %APPDATA%\zim\data\zim\plugins\
 
 
 **TODO:** The present version doesn't update the labels in a "Go" menu after changes in a configuration of the plugin (changes are applied with a restart of application).
