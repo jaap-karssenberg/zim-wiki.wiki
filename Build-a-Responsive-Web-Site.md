@@ -8,8 +8,6 @@ The [Ecodiv-responsive](https://github.com/ecodiv/Ecodiv-responsive) template of
 
 Another example is the [Ecodiv-mobile](https://github.com/ecodiv/Ecodiv-mobile) template. This is a mobile first theme, but it also looks good on your desktop.
 
-* Live example: [Fact sheets for the PNV map of eastern Africa](http://maps.vegetationmap4africa.org/docs.html)
-
 These templates and others are available from the ['Third party templates' page](https://github.com/jaap-karssenberg/zim-wiki/wiki/Templates)
 
 Look at the [Templates](http://zim-wiki.org/manual/Help/Templates.html) page in the manual for instructions for adding a 3rd-party template. See [Config Files](http://zim-wiki.org/manual/Help/Config_Files.html) for the correct path in Windows.
