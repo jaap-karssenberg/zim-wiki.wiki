@@ -17,6 +17,8 @@ See also the [Wikipedia overview of online backup services](http://en.wikipedia.
 
 ## How to Synch your zim Notebooks with Ubuntu One
 
+Please note, the Ubuntu One service has been closed. The steps below could, with some small modifications, also be used to synch your notebook with Dropbox or comparable services.
+
 You can synch single, multiple, or ALL of your zim notebooks.  This example is for a single ZIM notebook folder called MAIN. Any folder, empty or otherwise, can become a ZIM notebook - it just has to have been 'added' using ZIM which will then create a ``notebook.zim`` file within that folder (this is currently a 5-line text file that contains the ZIM notebook name and the ZIM version number amongst other things).
 
 ### From within Ubuntu
