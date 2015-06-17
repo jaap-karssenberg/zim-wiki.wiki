@@ -11,8 +11,7 @@ There are programs and services which copy your data from your computer to the w
 ### Which software
 
 * [Dropbox](http://www.dropbox.com)
-* [Ubuntu One](http://one.ubuntu.com). Available for download [here](https://one.ubuntu.com/downloads). 
-_Note: Ubuntu One is being suspended, and will no longer operate..._
+* Google Drive
 
 See also the [Wikipedia overview of online backup services](http://en.wikipedia.org/wiki/List_of_online_backup_services)
 
