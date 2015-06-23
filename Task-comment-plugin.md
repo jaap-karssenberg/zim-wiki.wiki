@@ -21,7 +21,7 @@ Examples:
 
 Click this link and save the page as a file (taskcomment.py) into the plugins folder of Zim Wiki
 
-[Task comment plugin](https://bugs.launchpad.net/zim/+bug/1457558/+attachment/4413308/+files/taskcomment.py)
+[Task comment plugin](https://bugs.launchpad.net/zim/+bug/1457558/+attachment/4419137/+files/taskcomment.py)
 
 Within Windows, the plugins folder is here (Zim Version > 0.62):
 %appdata% and then \Roaming\zim\data\zim\plugins
