@@ -1,5 +1,5 @@
 *********************************************************
-See the [Theme manager Plugin](https://github.com/jaap-karssenberg/zim-wiki/wiki/Theme-manager-(Windows-Version-of-Zim))) which helps you do this via a nice gui.
+See the [Theme manager Plugin](https://github.com/jaap-karssenberg/zim-wiki/wiki/Theme-manager-(Windows-Version-of-Zim)) which helps you do this via a nice gui.
 
 ********************************************************
 
