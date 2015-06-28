@@ -48,7 +48,7 @@ The TreeMap plugin:
 #
 # treemapeditor.py
 #
-# This is a plugin for Zim, which creates treeMap based on tabbed keywords.
+# This is a plugin for Zim, which creates treeMap graph based on tabbed keywords.
 #
 #
 # Author: NorfCran <norfcran@gmail.com>
@@ -59,6 +59,8 @@ The TreeMap plugin:
 
 import pydot
 
+import logging
+
 from zim.plugins.base.imagegenerator import ImageGeneratorPlugin, ImageGeneratorClass
 from zim.fs import File, TmpFile
 from zim.config import data_file
@@ -68,6 +70,7 @@ from zim.applications import Application, ApplicationError
 # TODO put these commands in preferences
 dotcmd = ('twopi', '-Tpng', '-o')
 
+logger = logging.getLogger('zim.plugins')
 
 class InsertTreeMapPlugin(ImageGeneratorPlugin):
 
@@ -97,7 +100,7 @@ class TreeMapGenerator(ImageGeneratorClass):
   uses_log_file = False
 
   object_type = 'treemap'
-  scriptname = 'treemap.dot'
+  scriptname = 'treemap.tab'
   imagename = 'treemap.png'
 
   def __init__(self, plugin):
@@ -107,8 +110,12 @@ class TreeMapGenerator(ImageGeneratorClass):
     self.pngfile = File(self.dotfile.path[:-4] + '.png') # len('.dot') == 4
 
   def generate_image(self, text):
-
+    #print "text: %s" % text
     # Write to tmp file
+    text = text.split("\n")
+    #logger.debug("text:\n%s" % text)
+    #logger.debug("edges:\n%s" % self.createEdges(text))
+    #logger.debug("graph:\n%s" % self.createGraphFromEdges(self.createEdges(text)))
     self.dotfile.write(self.createGraphFromEdges(self.createEdges(text)))
     # Call GraphViz
     try:
