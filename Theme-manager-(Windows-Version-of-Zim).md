@@ -3,7 +3,7 @@ This plugin helps you importing and managing themes of the Windows Version of Zi
 
 Click this link and save the page as a file (thememanager.py) into the plugins folder of Zim Wiki
 
-[Theme manager Plugin](https://bugs.launchpad.net/zim/+bug/1464323/+attachment/4420055/+files/thememanager.py)
+[Theme manager Plugin](https://bugs.launchpad.net/zim/+bug/1464323/+attachment/4422461/+files/thememanager.py)
 
 Within Windows, the plugins folder is here (Zim Version > 0.62):
 %appdata% and then \Roaming\zim\data\zim\plugins
