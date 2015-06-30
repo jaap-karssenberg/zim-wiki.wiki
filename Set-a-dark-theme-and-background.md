@@ -41,6 +41,14 @@ If installed to C:\Program Files (x86)\Zim Desktop Wiki, you may have to adjust 
 
 * Save gtkrc and restart Zim
 
+## Instructions for Windows (installed from source)
+ * If zim is run from the source code, these files may need to reside in a different location, due to the dependence on the local installation of the PyGTK runtime. On my system, these locations were: 
+
+        C:\Python\Lib\site-packages\gtk-2.16.6\share\themes
+        C:\Python\Lib\site-packages\gtk-2.16.6\etc\gtk-2.0
+ 
+ * Placing the `Nodoka-Midnight` folder and `gtkrc` file in those folders got the dark theme working for me with zim 0.63
+
 ## Changing the text colours
 
 To change the formatted text colours you need to edit style.conf, which is located in ``...\Data\Config\zim\style.conf`` for a portable installation (it might not exist by default, see the zim manual). All the instructions are already in the Zim manual http://zim-wiki.org/manual/Help/Config_Files.html .
