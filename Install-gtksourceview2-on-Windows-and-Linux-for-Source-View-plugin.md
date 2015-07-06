@@ -1,7 +1,10 @@
 ## Installation Windows ##
+
 This chapter describes the installation of the gtksourceview2 on Windows which is required to use the "Source View" (Codeblokken) plugin.
 
-Note: gtksourceview2 is currently not available in the Windows Release 0.62 http://www.glump.net/software/zim-windows. A workaround is to install:
+~~Note: gtksourceview2 is currently not available in the Windows Release 0.62 http://www.glump.net/software/zim-windows.~~ Release 0.63 for Windows includes GtkSourceView.
+
+A workaround is to install:
    * Python
    * A PyGTK package which includes the gtksourceview2 
    * Zim full source.
