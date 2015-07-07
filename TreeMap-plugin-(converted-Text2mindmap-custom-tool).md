@@ -41,8 +41,9 @@ Seasons
 Output of this TreeMap plugin:
 ![](images/mindmap_formatted.png)
 
-The TreeMap plugin:
+Recommended to download the plugin from the following link: [treemapeditor.py](https://bugs.launchpad.net/zim/+bug/1472408/+attachment/4426014/+files/treemapeditor.py)
 
+The code is listed on the following lines:
 ```python
 # -*- coding: utf-8 -*-
 #
@@ -95,7 +96,7 @@ This plugin provides a hierachical editor for zim based on Twopi (part of Graphv
         import pydot
     except ImportError:
         has_dotmod = False
-    return has_dotmod, [("GraphViz", has_dotmod, False)]
+    return has_dotmod, [("GraphViz", has_dotmod, True)]
 
 class TreeMapGenerator(ImageGeneratorClass):
 
