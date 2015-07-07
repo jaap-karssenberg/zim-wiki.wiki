@@ -49,15 +49,14 @@ The TreeMap plugin:
 # treemapeditor.py
 #
 # This is a plugin for Zim, which creates treeMap graph based on tabbed keywords.
+# Initial version comes from the following source: http://blog.ynema.com/?p=192
 #
 #
 # Author: NorfCran <norfcran@gmail.com>
-# Date: 2014-09-30
-# Copyright (c) 2014, released under the GNU GPL v2 or higher
+# Date: 2015-07-07
+# Copyright (c) 2015, released under the GNU GPL v2 or higher
 #
 #
-
-import pydot
 
 import logging
 
@@ -91,9 +90,12 @@ This plugin provides a hierachical editor for zim based on Twopi (part of Graphv
 
   @classmethod
   def check_dependencies(klass):
-    has_dotcmd = Application(dotcmd).tryexec()
-    return has_dotcmd, [("GraphViz", has_dotcmd, True)]
-
+    has_dotmod = True
+    try:
+        import pydot
+    except ImportError:
+        has_dotmod = False
+    return has_dotmod, [("GraphViz", has_dotmod, False)]
 
 class TreeMapGenerator(ImageGeneratorClass):
 
@@ -110,12 +112,9 @@ class TreeMapGenerator(ImageGeneratorClass):
     self.pngfile = File(self.dotfile.path[:-4] + '.png') # len('.dot') == 4
 
   def generate_image(self, text):
-    #print "text: %s" % text
-    # Write to tmp file
-    text = text.split("\n")
-    #logger.debug("text:\n%s" % text)
-    #logger.debug("edges:\n%s" % self.createEdges(text))
-    #logger.debug("graph:\n%s" % self.createGraphFromEdges(self.createEdges(text)))
+    # string has to be treated differently, if list is passed do nothing
+    if type(text) is str:
+        text = text.split("\n")
     self.dotfile.write(self.createGraphFromEdges(self.createEdges(text)))
     # Call GraphViz
     try:
