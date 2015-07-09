@@ -41,7 +41,7 @@ Seasons
 Output of this TreeMap plugin:
 ![](images/mindmap_formatted.png)
 
-Recommended to download the plugin from the following link: [treemapeditor.py](https://bugs.launchpad.net/zim/+bug/1472408/+attachment/4426014/+files/treemapeditor.py)
+Recommended to download the plugin from the following link: [treemapeditor.py](https://bugs.launchpad.net/zim/+bug/1472408/+attachment/4427202/+files/treemapeditor.py)
 
 The code is listed on the following lines:
 ```python
@@ -54,18 +54,23 @@ The code is listed on the following lines:
 #
 #
 # Author: NorfCran <norfcran@gmail.com>
-# Date: 2015-07-07
+# Date: 2015-07-09
 # Copyright (c) 2015, released under the GNU GPL v2 or higher
 #
 #
 
 import logging
+try:
+  import pydot
+  has_dotmod = True
+except ImportError:
+  has_dotmod = False
+     
 
 from zim.plugins.base.imagegenerator import ImageGeneratorPlugin, ImageGeneratorClass
 from zim.fs import File, TmpFile
 from zim.config import data_file
 from zim.applications import Application, ApplicationError
-
 
 # TODO put these commands in preferences
 dotcmd = ('twopi', '-Tpng', '-o')
@@ -89,14 +94,21 @@ This plugin provides a hierachical editor for zim based on Twopi (part of Graphv
   edit_label = _('_Edit TreeMap') # T: menu item
   syntax = None
 
+  #@classmethod
+  #def check_dependencies(klass):
+  #  has_dotmod = True
+  #  try:
+  #      import pydot
+  #  except ImportError:
+  #      has_dotmod = True
+  #  return has_dotmod, [("GraphViz", has_dotmod, True)]
+
   @classmethod
   def check_dependencies(klass):
-    has_dotmod = True
-    try:
-        import pydot
-    except ImportError:
-        has_dotmod = False
-    return has_dotmod, [("GraphViz", has_dotmod, True)]
+     has_dotcmd = Application(dotcmd).tryexec()
+     return (has_dotmod and has_dotcmd), \
+        [("pydot", has_dotmod, True), ("GraphViz", has_dotcmd, True)]
+
 
 class TreeMapGenerator(ImageGeneratorClass):
 
@@ -115,7 +127,9 @@ class TreeMapGenerator(ImageGeneratorClass):
   def generate_image(self, text):
     # string has to be treated differently, if list is passed do nothing
     if type(text) is str:
-        text = text.split("\n")
+      text = text.split("\n")
+    if len(text) == 1:
+      text = [text[0],"\tnewline + TAB + keyword"]
     self.dotfile.write(self.createGraphFromEdges(self.createEdges(text)))
     # Call GraphViz
     try:
@@ -174,7 +188,7 @@ class TreeMapGenerator(ImageGeneratorClass):
     # remove whitespaces
     node = node.strip()
     # __underlined__
-    if node.startswith("__") and node.endswith("__"):
+    if node.startswith("\"__") and node.endswith("__\""):
       return {'shape':'box',
       'style':'"rounded,filled"',
       'penwidth':'2',
@@ -183,7 +197,7 @@ class TreeMapGenerator(ImageGeneratorClass):
       'color':colors_nodes[level],
       'fontcolor':'black'}
     # **bold**
-    if node.startswith("**") and node.endswith("**"):
+    if node.startswith("\"**") and node.endswith("**\""):
       return {'shape':'box',
       'style':'"rounded, filled"',
       'penwidth':'2',
@@ -193,7 +207,7 @@ class TreeMapGenerator(ImageGeneratorClass):
       'fontcolor':'black',
       'fontsize':'15'}
     # //italic//
-    if node.startswith("//") and node.endswith("//"):
+    if node.startswith("\"//") and node.endswith("//\""):
       return {'shape':'box',
       'style':'"rounded, filled"',
       'penwidth':'2',
@@ -212,14 +226,8 @@ class TreeMapGenerator(ImageGeneratorClass):
 
   def createEdges(self, lines):
     edge_list = ['' for x in range(50)]
-    mindmaps = []
     edges = []
     for line in lines:
-      if (line is "" and len(edges) > 0):
-        print "mindmap name: %s" % edges[0][0]
-        mindmaps.append(edges)
-        edges = []
-        continue
       # identify right indent (tabs excluding tabs in the text)
       tabs_all = line.count('\t')
       line = line.strip().replace(":", "")
@@ -228,23 +236,18 @@ class TreeMapGenerator(ImageGeneratorClass):
       index = line.find("\t")
       if index is not -1: line = line[:index]
       # assign extracted text from a line
-      edge_list[pos] = "%s" % line
+      edge_list[pos] = "\"%s\"" % line
       if pos:
         edges.append((edge_list[pos - 1], edge_list[pos], pos - 1))
-    if (len(edges) > 0):
-      print "mindmap name: %s" % edges[0][0]
-      mindmaps.append(edges)
-    return mindmaps
+    return edges
 
-  def createGraphFromEdges(self, mindmaps):
-    for edges in mindmaps:
-      # defines graph (according to configuration variables)
-      g = pydot.Dot(splines=self.splines, overlap=self.overlap, ranksep=self.ranksep, root="%s" % edges[0][0])
-      # iterates through edges
-      for edge in edges:
-        g.add_node(pydot.Node(edge[0], **self.getAttributes(edge[0], edge[2])))
-        g.add_node(pydot.Node(edge[1], **self.getAttributes(edge[1], edge[2] + 1)))
-        g.add_edge(pydot.Edge(edge[0], edge[1], **self.getAttributes((edge[0], edge[0]), edge[2])))
-      # in a case that there is only one mindmap on a page there is no reason for extension of a mm_title to a mm_title_rootnode
-      return g.create_dot()
-```
+  def createGraphFromEdges(self, edges):
+    # defines graph (according to configuration variables)
+    g = pydot.Dot(splines=self.splines, overlap=self.overlap, ranksep=self.ranksep, root="%s" % edges[0][0])
+    # iterates through edges
+    for edge in edges:
+      g.add_node(pydot.Node(edge[0], **self.getAttributes(edge[0], edge[2])))
+      g.add_node(pydot.Node(edge[1], **self.getAttributes(edge[1], edge[2] + 1)))
+      g.add_edge(pydot.Edge(edge[0], edge[1], **self.getAttributes((edge[0], edge[0]), edge[2])))
+    # in a case that there is only one mindmap on a page there is no reason for extension of a mm_title to a mm_title_rootnode
+    return g.create_dot()
