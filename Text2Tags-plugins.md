@@ -26,3 +26,11 @@ The current implementation allows this:
 Source pattern: %Ln%, %Fn%, %Mn% (-> free to use any delimiter, free to use any text in between %%, pattern needs to reflect the source data’s pattern)
 
 Target pattern: %Ln%%Fn% (-> free to use order, free to use any delimiter which Zim allows, text used between %% needs to be the same as in source pattern, pattern is case sensitive)
+
+Click this link and save the page as a file (Text2Tags.py) into the plugins folder of Zim Wiki
+
+[Text2Tags](https://bugs.launchpad.net/zim/+bug/1482984/+attachment/4441718/+files/Text2Tags.py)
+
+Within Windows, the plugins folder is here (Zim Version > 0.62): %appdata% and then \Roaming\zim\data\zim\plugins
+
+[go back](https://github.com/jaap-karssenberg/zim-wiki/wiki/Plugins)
