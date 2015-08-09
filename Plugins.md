@@ -8,17 +8,11 @@ Most plugins listed below need to be manually copied to the Zim plugins folder. 
 ## Extra plugins
 
 * [[Bookmarks Plugin]]
-
 * [[Due date Plugin]]
-
 * [[Autocompletion Plugin]]
-
 * [[Search tagged pages]]
-
 * [[Tasklist plugin with tag autocompletion]]
-
 * [[Mendeley Plugin]]
-
 * [[TreeMap Plugin (converted-Text2mindmap-custom-tool)]]
-
 * [[Crypt Selection Plugin]]
+* [[Text2Tags-plugin]]
