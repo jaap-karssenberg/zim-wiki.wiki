@@ -20,7 +20,7 @@ As you can see, even my full name does not fit into that pattern, as I have a mi
 *  Set the source and the destination pattern
 *  Set filters to remove anything from the tags, now with * as wildcard.
    Following works: (\*) or <\*> removes everything within () or <> including the brackets.
-   Or something like *@ or @*
+   Or something like \*@ or @\*
 
 *  Compare the data with existing tags and select similar instead
 
