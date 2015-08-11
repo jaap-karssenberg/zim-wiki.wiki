@@ -16,3 +16,4 @@ Most plugins listed below need to be manually copied to the Zim plugins folder. 
 * [[TreeMap Plugin (converted-Text2mindmap-custom-tool)]]
 * [[Crypt Selection Plugin]]
 * [[Text2Tags-plugin]]
+* [[Theme-manager-(Windows-Version-of-Zim)]]
