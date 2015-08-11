@@ -8,11 +8,11 @@ I stumbled into this:
 
 My Zim implementation:
 
-•	I installed ImageMagick to c:\Tools\ImageMagick
-•	Added C:\Tools\ImageMagick\ to PATH
-•	Created this batch file wbclean.bat
+* I installed ImageMagick to c:\Tools\ImageMagick
+* Added C:\Tools\ImageMagick\ to PATH
+* Created this batch file wbclean.bat
 
-mkdir "%1\tmp_dir"
+`mkdir "%1\tmp_dir"
 
 cd %1
 FOR %%A IN ("*.jpg" "*.gif" "*.png") DO (
@@ -30,8 +30,9 @@ FOR %%A IN ("*.jpg" "*.gif" "*.png") DO (
 copy *.* %1\*.*
 cd %1
 del /q /s /f "%1\tmp_dir"
-rmdir "%1\tmp_dir"
+rmdir "%1\tmp_dir"`
 
-•	Created a custom tool entry
-o	Name: Convert Images 50%
-o	Command: C:\Tools\ImageMagick\wbclean.bat %d
+
+* Created a custom tool entry
+* Name: Convert Images 50%
+* Command: C:\Tools\ImageMagick\wbclean.bat %d
