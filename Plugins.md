@@ -17,3 +17,4 @@ Most plugins listed below need to be manually copied to the Zim plugins folder. 
 * [[Crypt Selection Plugin]]
 * [[Text2Tags-plugin]]
 * [[Theme-manager-(Windows-Version-of-Zim)]]
+* [[Task-comment-plugin]]
