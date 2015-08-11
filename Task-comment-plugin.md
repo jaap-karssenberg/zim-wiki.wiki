@@ -6,7 +6,7 @@ Either configure your format in preferences or re-use the date format within the
 Standard is [comment: %Y-%m-%d]
 
 Value add is:
- - quickly add a task comment comment field with date
+ - quickly add a task comment field with date
 
 Examples:
 
