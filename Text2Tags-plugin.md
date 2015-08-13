@@ -32,7 +32,7 @@ Target pattern: %Ln%%Fn% (-> free to use order, free to use any delimiter which 
 
 Click this link and save the page as a file (Text2Tags.py) into the plugins folder of Zim Wiki
 
-[Text2Tags](https://bugs.launchpad.net/zim/+bug/1482984/+attachment/4442738/+files/Text2Tags.py)
+[Text2Tags](https://bugs.launchpad.net/zim/+bug/1482984/+attachment/4444397/+files/Text2Tags.py)
 
 Within Windows, the plugins folder is here (Zim Version > 0.62): %appdata% and then \Roaming\zim\data\zim\plugins
 
