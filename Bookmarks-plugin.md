@@ -1,3 +1,11 @@
+
+
+_**As of zim 0.64 there is a default bookmarks plugin in zim.**_
+
+_**Information below may be aut of date**_
+
+--------
+
 This plugin targets fast access to 10 configurable bookmarks.
 Configuration takes place in the plugin itself, so user has to copy a present location of a page and paste it in the configuration to a corresponding bookmark number.
 These bookmarks are accessible from a menu "Go" and by key-bindings (Alt+[0-9]).
