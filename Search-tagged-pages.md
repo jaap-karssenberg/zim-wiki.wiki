@@ -3,6 +3,8 @@ If you try to find any information within your notes, you usually look for a tag
 This plugin gives you an additional interface with a tag search (with auto completion) and a tag cloud with
 a full text search possibility.
 
+**Update V1.14 -- word at cursor position is taken and looked up directly**
+
 **Update V1.11 - Added following Use Case:**
  * You want to link pages within your current page which have a topic in common. As you have tagged these pages with the same tag, you can use the tag to identify these pages.
 
@@ -13,7 +15,7 @@ So instead of searching through your pages and manually adding the dedicated pag
 (https://bugs.launchpad.net/zim/+bug/1363184)
 
 [Search tagged pages for Zim >0.61]
-(https://bugs.launchpad.net/zim/+bug/1363184/+attachment/4402481/+files/search_tagged_pages_z061.py)
+(https://bugs.launchpad.net/zim/+bug/1363184/+attachment/4489555/+files/search_tagged_pages.py)
 
 Within Windows, the plugins folder is here (Zim Version > 0.62): %appdata% and then \Roaming\zim\data\zim\plugins
 
