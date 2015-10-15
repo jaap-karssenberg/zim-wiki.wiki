@@ -1,6 +1,6 @@
 Here I show you how to create a small add-on, which provides the functionality to push your edits directly to your git remote repository from Zim.
 
-This requires that you have set up ssh for your git repository. See https://confluence.atlassian.com/bitbucket/set-up-ssh-for-git-728138079.html for reference.
+This requires that you have set up ssh for your git repository, because you would be asked for your user name and password for each commit otherwise, which makes the script interactive and thus unusable. See https://confluence.atlassian.com/bitbucket/set-up-ssh-for-git-728138079.html for reference.
 
 Create the shell script ~/scripts/zim-git-push.sh with the following content:
 
