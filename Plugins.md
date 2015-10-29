@@ -8,7 +8,6 @@ Most plugins listed below need to be manually copied to the Zim plugins folder. 
 ## Extra plugins
 
 * [[Gnome Shell Search Plugin]]
-* [[Bookmarks Plugin]]
 * [[Due date Plugin]]
 * [[Autocompletion Plugin]]
 * [[Search tagged pages]]
