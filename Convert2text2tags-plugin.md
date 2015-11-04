@@ -37,9 +37,9 @@ Target pattern: %Ln%%Fn% (-> free to use order, free to use any delimiter which 
 
 * Send mail to selected tags with email address associated in the contacts page.
 
-Click this link and save the page as a file (Text2Tags.py) into the plugins folder of Zim Wiki
+Click this link and save the page as a file (Convert2Tags2Mail.py) into the plugins folder of Zim Wiki
 
-[Text2Tags](https://bugs.launchpad.net/zim/+bug/1482984/+attachment/4512714/+files/Convert2Tags2Mail.py)
+[Convert2Tags2Mail](https://bugs.launchpad.net/zim/+bug/1482984/+attachment/4512714/+files/Convert2Tags2Mail.py)
 
 Within Windows, the plugins folder is here (Zim Version > 0.62): %appdata% and then \Roaming\zim\data\zim\plugins
 
