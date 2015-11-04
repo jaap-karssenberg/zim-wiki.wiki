@@ -25,14 +25,20 @@ As you can see, even my full name does not fit into that pattern, as I have a mi
 *  Compare the data with existing tags and select similar instead
 
 The current implementation allows this:
-
+* Convert selected text to tags
 Source pattern: %Ln%, %Fn%, %Mn% (-> free to use any delimiter, free to use any text in between %%, pattern needs to reflect the source data’s pattern)
 
 Target pattern: %Ln%%Fn% (-> free to use order, free to use any delimiter which Zim allows, text used between %% needs to be the same as in source pattern, pattern is case sensitive)
 
+* Import calendar file (ics) into a note
+
+* Import data into a contacts page.
+
+* Send mail to selected tags with email address associated in the contacts page.
+
 Click this link and save the page as a file (Text2Tags.py) into the plugins folder of Zim Wiki
 
-[Text2Tags](https://bugs.launchpad.net/zim/+bug/1482984/+attachment/4444397/+files/Text2Tags.py)
+[Text2Tags](https://bugs.launchpad.net/zim/+bug/1482984/+attachment/4512714/+files/Convert2Tags2Mail.py)
 
 Within Windows, the plugins folder is here (Zim Version > 0.62): %appdata% and then \Roaming\zim\data\zim\plugins
 
