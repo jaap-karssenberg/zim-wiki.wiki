@@ -15,6 +15,6 @@ Most plugins listed below need to be manually copied to the Zim plugins folder. 
 * [[Mendeley Plugin]]
 * [[TreeMap Plugin (converted-Text2mindmap-custom-tool)]]
 * [[Crypt Selection Plugin]]
-* [[Text2Tags-plugin]]
+* [[Convert2Tags2Mail-plugin]]
 * [[Theme-manager-(Windows-Version-of-Zim)]]
 * [[Task-comment-plugin]]
