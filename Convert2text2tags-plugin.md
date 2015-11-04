@@ -25,8 +25,9 @@ As you can see, even my full name does not fit into that pattern, as I have a mi
 *  Compare the data with existing tags and select similar instead
 
 The current implementation allows this:
-* Convert selected text to tags
-Source pattern: %Ln%, %Fn%, %Mn% (-> free to use any delimiter, free to use any text in between %%, pattern needs to reflect the source data’s pattern)
+* Convert selected text to tags.
+
+Source pattern: %Ln%, %Fn%, %Mn% (-> free to use any delimiter, free to use any text in between %%, pattern needs to reflect the source data’s pattern).
 
 Target pattern: %Ln%%Fn% (-> free to use order, free to use any delimiter which Zim allows, text used between %% needs to be the same as in source pattern, pattern is case sensitive)
 
