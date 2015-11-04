@@ -14,7 +14,7 @@ As you can see, even my full name does not fit into that pattern, as I have a mi
 
  Then I thought: ‘What if others have other data, where the delimiter is not semicolon?’
 
- Long story short:
+ Long story short. With this plugin...
 
 *  You are able to select the delimiter
 *  Set the source and the destination pattern
