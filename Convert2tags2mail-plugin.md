@@ -35,7 +35,12 @@ Target pattern: %Ln%%Fn% (-> free to use order, free to use any delimiter which 
 
 * Import data into a contacts page.
 
-* Send mail to selected tags with email address associated in the contacts page.
+* Send mail to selected tags with email address associated in the contacts page (with pre selection of the subject)
+
+* Recognition of chapters (see preferences) to split import data into these chapters (e.g. Attendees, Contexts, Invitation message)
+
+* Tag suggestion according to the imported invitation text and file name
+
 
 Click this link and save the page as a file (Convert2Tags2Mail.py) into the plugins folder of Zim Wiki
 
