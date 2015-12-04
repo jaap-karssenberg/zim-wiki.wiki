@@ -18,3 +18,4 @@ Most plugins listed below need to be manually copied to the Zim plugins folder. 
 * [[Convert2tags2mail-plugin]]
 * [[Theme-manager-(Windows-Version-of-Zim)]]
 * [[Task-comment-plugin]]
+* [Instant search plugin](https://github.com/e3rd/zim-plugin-instantsearch/)
