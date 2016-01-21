@@ -1,4 +1,4 @@
-In Widows 8, 8.1, and 10 (?) with a "high DPI" display, GTK apps' menus and toolbars look fuzzy because GTK doesn't handle Windows' new API for dealing with pixel density in the displays.
+In Widows 8, 8.1, and 10 (?) with a "high DPI" display, GTK apps' text looks fuzzy because GTK doesn't handle Windows' new API for dealing with pixel density in the displays.
 
 To fix this in Zim, start with Zim running. Right-click on the taskbar entry for Zim.
 
