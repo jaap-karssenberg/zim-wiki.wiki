@@ -15,3 +15,7 @@ Open the "Properties" dialog box. Go to the "Compatibility" tab. Turn on the "Di
 Click "OK" and restart Zim.
 
 This should work for all GTK apps, not just Zim. It looks to me like the fonts are the same size, just not blurry anymore.
+
+Before: http://i.imgur.com/n3oJCwW.png
+
+After: http://i.imgur.com/Dvrk2Ju.png
