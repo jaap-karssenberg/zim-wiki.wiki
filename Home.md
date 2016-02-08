@@ -40,6 +40,7 @@ _Do **NOT** use this wiki to ask questions, we have a [mailing list](https://lau
 
 * Discussion
   * [[Use R Markdown formatting]]
+  * [[Android app design and development]]
 
 _[[How to upload an image to this wiki]]_
 
