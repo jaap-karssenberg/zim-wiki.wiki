@@ -18,8 +18,8 @@ If you want to create hyperlinks to your Microsoft Outlook messages in Zim, ther
 
 We will do the following:
 
-1. Create a Visual Basic macro in Microsoft Outlook, linked to a button on the message view form, that will copy the current message as Zim link looking like this: `[[outlook?MESSAGEID|Outlook: SUBJECT (SENDER)]]`.
-2. Create a Zim interwiki link configuration that maps `outlook?` links to a hidden fake URI scheme looking like this: `outlookzim://MESSAGEID`.
+1. Create a Visual Basic macro in Microsoft Outlook, linked to a button on the message view form, that will copy the current message as Zim link looking like this: `[[outlook?GUID|Outlook: SUBJECT (SENDER)]]`.
+2. Create a Zim interwiki link configuration that maps `outlook?` links to a hidden fake URI scheme looking like this: `outlookzim://GUID`.
 3. Create a Windows Desktop URI configuration for the `outlookzim:` URI scheme and the standard (but missing) `outlook:` URI scheme.
-4. Create a VBScript shell script file to handle fake `outlookzim:` URI scheme and send the message ID to Outlook using the correct `outlook:MESSAGEID` URI format.
+4. Create a VBScript shell script file to handle fake `outlookzim:` URI scheme and send the message ID to Outlook using the correct `outlook:GUID` URI format.
 
