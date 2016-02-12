@@ -524,5 +524,5 @@ You should be all set now. To try it out:
 
 1. Open a message in Microsoft Outlook.
 2. Click "Copy Zim Link" in the Ribbon.
-3. Paste the link into a Zim page.
+3. Paste the link into a Zim page. (If you want to see the markup you pasted reformatted as normal Zim text, use the View &rarr; Reload command, or just navigate to another page and back.)
 4. Close the original message window and click the link in Zim to test it.
