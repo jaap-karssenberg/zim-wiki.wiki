@@ -443,7 +443,7 @@ Go to File &rarr; Options &rarr; Trust Center &rarr; Trust Center Settings &rarr
 
 ## 2. Create a Zim Interwiki Link Configuration
 
-Open or create `$APPDATA/zim/config/zim/urls.list`. (If you don't know where `$APPDATA` is, do Start &rarr; Run %rarr; `"%APPDATA%"` .) 
+Open or create `$APPDATA/zim/config/zim/urls.list`. (If you don't know where `$APPDATA` is, do Start &rarr; Run &rarr; `"%APPDATA%"` .) 
 
 Add this to the file:
 
