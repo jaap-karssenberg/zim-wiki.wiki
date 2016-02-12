@@ -515,7 +515,7 @@ url = Replace(WScript.Arguments(0), "zim://", ":")
 If(Right(url, 1) = "/") Then
 	url = Left(url, Len(url) - 1)
 End If
-Shell.Run """C:\Program Files (x86)\Microsoft Office\Office15\OUTLOOK.EXE\"" /select " & url
+Shell.Run """C:\Program Files (x86)\Microsoft Office\Office15\OUTLOOK.EXE"" /select " & url
 ```
 
 # Usage
