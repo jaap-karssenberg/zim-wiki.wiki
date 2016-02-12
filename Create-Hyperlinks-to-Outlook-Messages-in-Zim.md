@@ -1,5 +1,3 @@
-[This page is in progress.]
-
 Main author: Brendan Kidwell (find me on the Zim mailing list or in the Zim chat room)
 
 Use the procedure and code on this page to:
