@@ -30,6 +30,7 @@ _Do **NOT** use this wiki to ask questions, we have a [mailing list](https://lau
   * [Define custom keybindings/shortcuts](https://github.com/jaap-karssenberg/zim-wiki/wiki/Defining-custom-keybindings)
   * [[Fix Fuzzy or Blurry Text in Windows]]
   * [[Fallback Font & Larger Checkbox]]
+  * [[Create Hyperlinks to Outlook Messages in Zim]]
 * Using zim to:
   * [[Build a Website]]
   * [[Build a Responsive Web Site]]
