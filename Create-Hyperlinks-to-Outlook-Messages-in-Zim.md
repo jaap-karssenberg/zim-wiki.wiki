@@ -33,7 +33,7 @@ Open Microsoft Outlook and hit ALT-F11 to open the Visual Basic editor.
 
 In the Projects page, right-click on Modules and insert two new Modules called `ClipboardAccess` and `ZimMacros`.
 
-![](vb_project_pane.png)
+![](http://i.imgur.com/YwMSzod.png)
 
 Paste the following into `ClipboardAccess`. This module provides a `SetClipboardText()` method needed by the other module.
 
@@ -425,7 +425,7 @@ Open any message in your Microsoft Outlook mail window. In the message window, r
 
 In the "Customize Ribbon" screen, add create a "Macros" Group under the "Message" tab, and add your Macro called "CopyZimLink" to it. Make sure you rename the button to "Copy Zim Link
 
-![](ribbon_edit.png)
+![](http://i.imgur.com/iYC1BKy.png)
 
 Test the macro by clicking your new "Copy Zim Link" button in the message view window. You should get something like this on the clipboard:
 
