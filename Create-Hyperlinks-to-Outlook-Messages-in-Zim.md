@@ -13,7 +13,7 @@ Use the procedure and code on this page to:
 If you want to create hyperlinks to your Microsoft Outlook messages in Zim, there are three obstacles:
 
 1. Microsoft Outlook responds to an `outlook:` URI scheme, but this scheme is not installed into the Windows desktop shell by default.
-2. Zim does not recognize `SCHEMENAME:ID` as a URI; it thinks its a page name. `outlook://GUID` is not a valid Microsoft Outlook message URI; there must be no `//`.
+2. Zim does not recognize `SCHEMENAME:ID` as a URI; it thinks it is an internal page name. `outlook://GUID` is not a valid Microsoft Outlook message URI; there must be no `//`.
 3. Microsoft Outlook provides no GUI action to copy the current message's URI to the clipboard.
 
 # Overview
