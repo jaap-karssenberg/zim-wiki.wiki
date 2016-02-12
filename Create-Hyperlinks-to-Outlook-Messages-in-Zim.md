@@ -421,7 +421,7 @@ End Sub
 
 Open any message in your Microsoft Outlook mail window. In the message window, right-click on empty space in the Ribbon and click "Customize Ribbon".
 
-In the "Customize Ribbon" screen, add create a "Macros" Group under the "Message" tab, and add your Macro called "CopyZimLink" to it. Make sure you rename the button to "Copy Zim Link
+In the "Customize Ribbon" screen, add a "Macros" Group under the "Message" tab, and add your Macro called "CopyZimLink" to it. Make sure you rename the button to "Copy Zim Link
 
 ![](http://i.imgur.com/iYC1BKy.png)
 
