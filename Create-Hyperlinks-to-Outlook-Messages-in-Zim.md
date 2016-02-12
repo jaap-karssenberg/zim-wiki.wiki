@@ -433,6 +433,14 @@ Test the macro by clicking your new "Copy Zim Link" button in the message view w
 [[outlook?00000000625FCB550BB66A4681C750C87A2AE4F10700A8277858FC141E4DAA43C94F6989434A00037EDEB1310000806A85761AA42549B5DCCF070B9A2CBC0002299A16AE0000|Outlook: Foo Bar (Alice)]]
 ```
 
+### Configure Microsoft Outlook to Allow Running Macros
+
+Your system administrator may have configured Microsoft Outlook to ignore macros. You won't notice this until you quit Microsoft Outlook and start it again in a new session that didn't **edit** the macro you created above.
+
+Go to File &rarr; Options &rarr; Trust Center &rarr; Trust Center Settings &rarr; Macro Settings, and make sure you've set it to "Notifications for all macros" or "Enable all macros".
+
+![](http://i.imgur.com/O8fOMJ2.png)
+
 ## 2. Create a Zim Interwiki Link Configuration
 
 Open or create `$APPDATA/zim/config/zim/urls.list`. (If you don't know where `$APPDATA` is, do Start &rarr; Run %rarr; `"%APPDATA%"` .) 
