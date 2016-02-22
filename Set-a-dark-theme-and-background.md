@@ -46,6 +46,11 @@ If installed to C:\Program Files (x86)\Zim Desktop Wiki, you may have to adjust 
 
         C:\Python\Lib\site-packages\gtk-2.16.6\share\themes
         C:\Python\Lib\site-packages\gtk-2.16.6\etc\gtk-2.0
+
+ * On another Windows installation, these locations were found in:
+
+        C:\Python27-win32\Lib\site-packages\gtk-2.0\runtime\share\themes
+        C:\Python27-win32\Lib\site-packages\gtk-2.0\runtime\etc\gtk-2.0
  
  * Placing the `Nodoka-Midnight` folder and `gtkrc` file in those folders got the dark theme working for me with zim 0.63
 
