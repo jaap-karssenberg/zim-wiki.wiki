@@ -2,7 +2,7 @@
 
 Best resource to start is the "HACKING" notebook in the zim source code. Also please have a look at the standard plugins to understand how things are done.
 
-Most plugins listed below need to be manually copied to the Zim plugins folder. On Linux, this folder can be found ~/.local/share/zim (look in your home folder after enabling 'show hidden files'). If it isn't there, you should create the folder yourself.
+Most plugins listed below need to be manually copied to the Zim plugins folder. On Linux, this folder can be found **`~/.local/share/zim/plugins`** (look in your home folder after enabling 'show hidden files'). If it isn't there, you should create the folder yourself.
 
 
 ## Extra plugins
