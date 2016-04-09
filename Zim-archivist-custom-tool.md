@@ -27,4 +27,4 @@ Clinking on Archive will open the page in your browser from your cache.
 **Links:**
 
 - [Project repository (git)](https://github.com/sciunto/ZimArchivist) The doc is located in doc/
-- [Blog with some posts on the idea (french)](http://sciunto.wordpress.com)
+- [Blog with some posts on the idea (french)](https://blog.sciunto.org/)
