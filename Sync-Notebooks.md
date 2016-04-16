@@ -63,3 +63,12 @@ In a Windows environment one can use git and tortoise-git to syncronise the wiki
 
 ### From within Mac OS X
 Anybody know how this is done?  Please add to the wiki.
+
+You can use unison as described above as well
+unison version 2.40.69 work great. 
+
+When using unison over ssh, one would want to configure the following ssh parameters: 
+  * ControlPath
+  * ControMaster
+As well as to setup a public key based authentication.
+
