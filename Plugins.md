@@ -20,3 +20,4 @@ Most plugins listed below need to be manually copied to the Zim plugins folder. 
 * [[Task-comment-plugin]]
 * [Instant search plugin](https://github.com/e3rd/zim-plugin-instantsearch/)
 * [Journal "now" button](https://github.com/Osndok/zim-plugin-nowbutton/)
+* [Scroll to line Plugin](https://github.com/Pl-M/zim-scrolltoline-plugin)
