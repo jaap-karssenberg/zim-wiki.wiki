@@ -22,4 +22,5 @@ Most plugins listed below need to be manually copied to the Zim plugins folder. 
 * [Journal "now" button](https://github.com/Osndok/zim-plugin-nowbutton/)
 * [Scroll to line Plugin](https://github.com/Pl-M/zim-scrolltoline-plugin)
 * [CLI "append" plugin](https://github.com/Osndok/zim-plugin-append)
+* [IconTags Plugin](https://github.com/Pl-M/zim-icontags-plugin)
 
