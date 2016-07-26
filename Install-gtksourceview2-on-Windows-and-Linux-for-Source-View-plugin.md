@@ -30,7 +30,10 @@ This chapter describes the gtksourceview2 installation on Linux.
 1. Download and install Zim:
    * http://zim-wiki.org/downloads/zim_0.62_all.deb
 2. Run in in command prompt:
-   * $ sudo apt-get install python-gtksourceview2
+   * Debian: 
+    `$ sudo apt-get install python-gtksourceview2`
+   * Fedora: 
+    `$ sudo dnf install pygtksourceview`
 2. Start Zim:
    * $ zim
 
