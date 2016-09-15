@@ -23,4 +23,4 @@ Most plugins listed below need to be manually copied to the Zim plugins folder. 
 * [Scroll to line Plugin](https://github.com/Pl-M/zim-scrolltoline-plugin)
 * [CLI "append" plugin](https://github.com/Osndok/zim-plugin-append)
 * [IconTags Plugin](https://github.com/Pl-M/zim-icontags-plugin)
-
+* [bobscalc Plugin](https://github.com/Osndok/zim-plugin-bobscalc)
