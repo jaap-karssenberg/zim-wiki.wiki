@@ -1,3 +1,5 @@
+We have tables in current version of Zim. Insert -> Table
+
 While we're waiting and hoping for someone to add table support to Zim :^) here's a quick and dirty workaround.
 
 ## Requirements
