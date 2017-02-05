@@ -2,11 +2,11 @@ You can use John Marks' [Eight-Five-Zero](https://github.com/jrm4/Eight-Five-Zer
 
 * Live example: [John's web site](http://jrm4.com/)
 
-The [Ecodiv-responsive](https://github.com/ecodiv/Ecodiv-responsive) template offers another example (originally based on John Marks' template). It renders a layout that adapts to the screen size of your device and includes a collapsible navigation menu at the left (large screens) or on top (small screens).
+The [Ecodiv-responsive](https://github.com/ecodiv/ZIM-templates) template offers another example (originally based on John Marks' template). It renders a layout that adapts to the screen size of your device and includes a collapsible navigation menu at the left (large screens) or on top (small screens).
 
-* Live example: [Online data sources](http://data.ecodiv.org/)
+* Live example: [Online data sources](http://vegetationmap4africa.org)
 
-Another example is the [Ecodiv-mobile](https://github.com/ecodiv/Ecodiv-mobile) template. This is a mobile first theme, but it also looks good on your desktop.
+Another example is the [Ecodiv-mobile](https://github.com/ecodiv/ZIM-templates) template. This is a mobile first theme, but it also looks good on your desktop.
 
 These templates and others are available from the ['Third party templates' page](https://github.com/jaap-karssenberg/zim-wiki/wiki/Templates)
 
