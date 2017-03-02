@@ -12,10 +12,11 @@ There are programs and services which copy your data from your computer to the w
 
 * [Dropbox](http://www.dropbox.com)
 * Google Drive
+* [SyncThing](http://syncthing.net/)
 
 See also the [Wikipedia overview of online backup services](http://en.wikipedia.org/wiki/List_of_online_backup_services)
 
-## How to Synch your zim Notebooks with Ubuntu One
+## How to Synch your zim Notebooks with Ubuntu One (Deprecated service)
 
 Please note, the Ubuntu One service has been closed. The steps below could, with some small modifications, also be used to synch your notebook with Dropbox or comparable services.
 
