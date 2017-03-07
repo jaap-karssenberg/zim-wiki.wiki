@@ -14,8 +14,13 @@ Value add of the due date plugin:
  - show calendar for selecting due date
  - change existing due date in a line
 
-Click this link and save the page as a file (duedate.py) into the plugins folder of Zim Wiki
+**This plugin is now integrated into the Task list plugin.**
 
+Click this link and save the page as a file (tasklist.py) into the plugins folder of Zim Wiki
+
+[Task list plugin](https://bugs.launchpad.net/zim/+bug/1349906/+attachment/4832849/+files/tasklist.py)
+
+I keep the single plugin until further notice:
 [Due date plugin for ZimWiki Version > 0.61](https://bugs.launchpad.net/zim/+bug/1348687/+attachment/4516463/+files/duedate.py)
 
 Within Windows, the plugins folder is here (Zim Version > 0.62):
