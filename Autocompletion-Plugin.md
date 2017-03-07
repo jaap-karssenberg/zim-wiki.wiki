@@ -2,7 +2,7 @@ This plugin provides auto completion for tags. When you press the @ key, a list 
 Currently the activation is set to ALT + Q, as the Windows version does not work properly with ALT-Gr + Q.
 
 
-This plugin is now integrated into the Task list plugin.
+**This plugin is now integrated into the Task list plugin.**
 
 Click this link and save the page as a file (tasklist.py) into the plugins folder of Zim Wiki
 
