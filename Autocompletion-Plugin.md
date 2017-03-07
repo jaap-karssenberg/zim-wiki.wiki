@@ -4,7 +4,7 @@ Currently the activation is set to ALT + Q, as the Windows version does not work
 
 This plugin is now integrated into the Task list plugin.
 
-Click this link and save the page as a file (autocompletion.py) into the plugins folder of Zim Wiki
+Click this link and save the page as a file (tasklist.py) into the plugins folder of Zim Wiki
 
 [Task list plugin](https://bugs.launchpad.net/zim/+bug/1349906/+attachment/4832849/+files/tasklist.py)
 
