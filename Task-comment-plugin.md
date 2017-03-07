@@ -19,7 +19,15 @@ Examples:
                 [comment: [2015-05-21]> Implemented the cursor to move inside the brackets for easier typing]
 
 
-Click this link and save the page as a file (taskcomment.py) into the plugins folder of Zim Wiki
+**This plugin is now integrated into the Task list plugin.**
+
+The comments are now collected and displayed within the task list plugin.
+
+Click this link and save the page as a file (tasklist.py) into the plugins folder of Zim Wiki
+
+[Task list plugin](https://bugs.launchpad.net/zim/+bug/1349906/+attachment/4832849/+files/tasklist.py)
+
+I keep the single plugin until further notice:
 
 [Task comment plugin](https://bugs.launchpad.net/zim/+bug/1457558/+attachment/4419137/+files/taskcomment.py)
 
