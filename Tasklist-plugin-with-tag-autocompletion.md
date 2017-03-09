@@ -31,7 +31,7 @@ I also integrated following plugins into the tasklist plugin:
 Click this link and save the page as a file into the plugins folder of Zim Wiki
 
 
-[tasklist.py] (https://bugs.launchpad.net/zim/+bug/1349906/+attachment/4833741/+files/tasklist.py) (for ZimWiki >= V0.61)
+[tasklist.py] (https://bugs.launchpad.net/zim/+bug/1349906/+attachment/4834840/+files/tasklist.py) (for ZimWiki >= V0.61)
 
 Within Windows, the plugins folder is here (Zim Version > 0.62): %appdata% and then \Roaming\zim\data\zim\plugins
 
