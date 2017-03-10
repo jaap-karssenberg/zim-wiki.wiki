@@ -27,10 +27,6 @@ Click this link and save the page as a file (tasklist.py) into the plugins folde
 
 [Task list plugin](https://bugs.launchpad.net/zim/+bug/1349906/+attachment/4835344/+files/tasklist.py)
 
-I keep the single plugin until further notice:
-
-[Task comment plugin](https://bugs.launchpad.net/zim/+bug/1457558/+attachment/4419137/+files/taskcomment.py)
-
 Within Windows, the plugins folder is here (Zim Version > 0.62):
 %appdata% and then \Roaming\zim\data\zim\plugins
 
