@@ -24,3 +24,4 @@ Most plugins listed below need to be manually copied to the Zim plugins folder. 
 * [CLI "append" plugin](https://github.com/Osndok/zim-plugin-append)
 * [IconTags Plugin](https://github.com/Pl-M/zim-icontags-plugin)
 * [bobscalc Plugin](https://github.com/Osndok/zim-plugin-bobscalc)
+* [Recent Pages Plugin](https://github.com/rockiger/recentpages)
