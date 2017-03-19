@@ -18,7 +18,7 @@ Value add of the due date plugin:
 
 Click this link and save the page as a file (tasklist.py) into the plugins folder of Zim Wiki
 
-[https://bugs.launchpad.net/zim/+bug/1349906/+attachment/4840428/+files/tasklist.py)
+[tasklist.py][https://bugs.launchpad.net/zim/+bug/1349906/+attachment/4840428/+files/tasklist.py)
 
 I keep the single plugin until further notice:
 [Due date plugin for ZimWiki Version > 0.61](https://bugs.launchpad.net/zim/+bug/1348687/+attachment/4516463/+files/duedate.py)
