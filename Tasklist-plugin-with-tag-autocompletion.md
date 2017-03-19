@@ -26,12 +26,20 @@ I also integrated following plugins into the tasklist plugin:
 * Task comment
 * Task Due date
 
+# V1.8 added history of ticked tasks with ticked date (together with pageview)
 
+The task list dialog is now showing the history of ticked tasks. If the task was ticked with
+the task list dialog, the ticked date is shown as well.
+
+With the updated pageview.py module, the tick date is added to / removed from the task text.
+This ticked date is also shown within the tasklist dialog.
+
+In addition, I changed the task comment format, now being formatted as superscript.
 
 Click this link and save the page as a file into the plugins folder of Zim Wiki
 
 
-[tasklist.py] (https://bugs.launchpad.net/zim/+bug/1349906/+attachment/4835344/+files/tasklist.py) (for ZimWiki >= V0.61)
+[Task list plugin](https://bugs.launchpad.net/zim/+bug/1349906/+attachment/4840428/+files/tasklist.py) (for ZimWiki >= V0.61)
 
 Within Windows, the plugins folder is here (Zim Version > 0.62): %appdata% and then \Roaming\zim\data\zim\plugins
 
