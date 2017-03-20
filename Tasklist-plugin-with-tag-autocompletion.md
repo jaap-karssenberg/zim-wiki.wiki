@@ -39,7 +39,7 @@ In addition, I changed the task comment format, now being formatted as superscri
 Click this link and save the page as a file into the plugins folder of Zim Wiki
 
 
-[Task list plugin](https://bugs.launchpad.net/zim/+bug/1349906/+attachment/4840428/+files/tasklist.py) (for ZimWiki >= V0.61)
+[Task list plugin](https://bugs.launchpad.net/zim/+bug/1349906/+attachment/4841216/+files/tasklist.py) (for ZimWiki >= V0.61)
 
 Within Windows, the plugins folder is here (Zim Version > 0.62): %appdata% and then \Roaming\zim\data\zim\plugins
 
