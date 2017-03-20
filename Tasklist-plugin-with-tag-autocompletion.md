@@ -36,6 +36,32 @@ This ticked date is also shown within the tasklist dialog.
 
 In addition, I changed the task comment format, now being formatted as superscript.
 
+## Task comment
+This plugin provides a task comment field for a task attached to ctrl + shift + >
+(see tools menu)
+
+Either configure your format in preferences or re-use the date format within the dates.list file maintained by the date function <ctrl>D.
+
+Standard is [comment: %Y-%m-%d]
+
+Value add is:
+ - quickly add a task comment field with date
+
+Examples:
+
+[ ] I really need to bring my plugins into a single branch [d:2015-06-30] @Murat !!!
+
+                [comment: [2015-05-21]> Need to respond to Jaaps email]
+
+[x] Finalize my task comment plugin [d:2015-05-21] @Murat !!!
+
+                [comment: [2015-05-21]> Implemented the cursor to move inside the brackets for easier typing]
+
+
+The comments are now collected and displayed within the task list plugin.
+
+
+
 Click this link and save the page as a file into the plugins folder of Zim Wiki
 
 
