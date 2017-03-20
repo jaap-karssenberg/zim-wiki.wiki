@@ -36,6 +36,15 @@ This ticked date is also shown within the tasklist dialog.
 
 In addition, I changed the task comment format, now being formatted as superscript.
 
+
+
+** Tag auto completion
+This plugin provides auto completion for tags. When you press the @ key, a list of available tags are shown and can be selected.
+
+Currently the activation is set to ALT + Q, as the Windows version does not work properly with ALT-Gr + Q.
+
+
+
 ## Task comment
 This plugin provides a task comment field for a task attached to ctrl + shift + >
 (see tools menu)
