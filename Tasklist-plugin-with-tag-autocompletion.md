@@ -26,7 +26,9 @@ I also integrated following plugins into the tasklist plugin:
 * Task comment
 * Task Due date
 
-# V1.8 added history of ticked tasks with ticked date (together with pageview)
+[2017-03-20]
+#Changelog
+ V1.8 added history of ticked tasks with ticked date (together with pageview)
 
 The task list dialog is now showing the history of ticked tasks. If the task was ticked with
 the task list dialog, the ticked date is shown as well.
