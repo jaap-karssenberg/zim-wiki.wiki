@@ -61,7 +61,7 @@ Examples:
 The comments are now collected and displayed within the task list plugin.
 
 
-
+## Download and import info
 Click this link and save the page as a file into the plugins folder of Zim Wiki
 
 
