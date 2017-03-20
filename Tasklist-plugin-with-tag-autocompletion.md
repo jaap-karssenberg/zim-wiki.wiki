@@ -43,6 +43,23 @@ This plugin provides auto completion for tags. When you press the @ key, a list 
 
 Currently the activation is set to ALT + Q, as the Windows version does not work properly with ALT-Gr + Q.
 
+## Due date
+
+This plugin gives you a keyboard shortcut (Control key + Period key) to add a due date to a task.
+
+Example:
+() I need to install this plugin in ZimWiki [d:2015-02-26]
+
+You can change the format within the dates.list file. The dates.list file can be accessed via
+the date function and the keyboard shortcut (Control key + D key).<br>
+Standard is [d: %Y-%m-%d]
+
+Value add of the due date plugin:
+ - quicker access to due date
+ - add x days to due date (number of days to be added can be changed within the plugin configuration)
+ - show due date in entry boxes for easier changing (+ press c for calendar)
+ - show calendar for selecting due date
+ - change existing due date in a line
 
 
 ## Task comment
