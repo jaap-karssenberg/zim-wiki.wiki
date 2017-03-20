@@ -2,6 +2,7 @@ I added an extra tag entry field with auto completion into the tasklist plugin w
 
 In addition you can now select several tags by using the STRG key. Keep STRG pressed and multi select with the mouse.
 
+# Additional implementations:
 
 ## Tag auto completion
 This plugin provides auto completion for tags. When you press the @ key, a list of available tags are shown and can be selected.
