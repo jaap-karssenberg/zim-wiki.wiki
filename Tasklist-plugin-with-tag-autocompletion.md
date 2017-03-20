@@ -5,9 +5,11 @@ In addition you can now select several tags by using the STRG key. Keep STRG pre
 # Additional implementations:
 
 ## Tag auto completion
-This function provides auto completion for tags. When you press the @ key, a list of available tags are shown and can be selected.
+This function provides auto completion for tags. When you press the @ key within your notebook,
+a list of available tags are shown and can be selected.
 
-Currently the activation is set to ALT + Q, as the Windows version does not work properly with ALT-Gr + Q.
+Currently the activation is set to ALT + Q,
+as the Windows version does not work properly with ALT-Gr + Q.
 
 ## Due date
 
