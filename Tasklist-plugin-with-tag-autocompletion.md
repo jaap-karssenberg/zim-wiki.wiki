@@ -67,19 +67,8 @@ Within Windows, the plugins folder is here (Zim Version > 0.62): %appdata% and t
 [go back](https://github.com/jaap-karssenberg/zim-wiki/wiki/Plugins)
 ***
 ## Changelog:
-[2017-03-07]
-Within the dialog, there are now 2 additional columns available for Tags and Comments. The text within
-the comment column is auto wrapped.
-I removed the tags from the tasks and display them within the additional tag column.
-The comments to tasks (from the comments plugin) are now collected as well and displayed within the comments column.
 
-Example:
-
-[] Implement the possiblity to tick tasks within the plugin [d:2017-03-31] @GüvenMurat
-   * comment: [2017-03-07]> Additional column needed
-   * comment: [2017-03-07]> Ask Jaap about the index implementation
-
-[2017-03-20]
+### [2017-03-20]
 Integrated following plugins into the tasklist plugin:
 * Tag auto completion
 * Task comment
@@ -94,5 +83,19 @@ With the updated pageview.py module, the tick date is added to / removed from th
 This ticked date is also shown within the tasklist dialog.
 
 In addition, I changed the task comment format, now being formatted as superscript.
+
+### [2017-03-07]
+Within the dialog, there are now 2 additional columns available for Tags and Comments. The text within
+the comment column is auto wrapped.
+I removed the tags from the tasks and display them within the additional tag column.
+The comments to tasks (from the comments plugin) are now collected as well and displayed within the comments column.
+
+Example:
+
+[] Implement the possiblity to tick tasks within the plugin [d:2017-03-31] @GüvenMurat
+   * comment: [2017-03-07]> Additional column needed
+   * comment: [2017-03-07]> Ask Jaap about the index implementation
+
+
 
 
