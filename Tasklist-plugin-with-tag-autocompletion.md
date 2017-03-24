@@ -69,16 +69,16 @@ Within Windows, the plugins folder is here (Zim Version > 0.62): %appdata% and t
 ## Changelog:
 
 ### [2017-03-24]
-V1.97 Tasklist: re-arranged elements within the dialog to fit for low resolution screens
-V1.96 Tasklist: fixed index issue when tasklist was activated before updating the plugin by increasing SQL_FORMAT_VERSION to 0.61
-V1.95 Taskcomment: code cleaning and fix for comment in strong / emphasis
-V1.94 Tasklist: label comments are also collected
-V1.93 Autocompletion: If text is selected after activation of AC, the selected text is replaced. If selected text
+* V1.97 Tasklist: re-arranged elements within the dialog to fit for low resolution screens
+* V1.96 Tasklist: fixed index issue when tasklist was activated before updating the plugin by increasing SQL_FORMAT_VERSION to 0.61
+* V1.95 Taskcomment: code cleaning and fix for comment in strong / emphasis
+* V1.94 Tasklist: label comments are also collected
+* V1.93 Autocompletion: If text is selected after activation of AC, the selected text is replaced. If selected text
 was itself a tag and the @ sign wasn't selected with, it remains after inserting the new selected tag
-V1.92 Ticking issue while column resizing solved, Pane positions are saved again
-V1.91 Filtering works now with comments as well
-V1.9 Added "tick / untick all tasks". Reworked tags list: Added tags from ticked tasks to tag list
-V1.84 Fixed [no date] entry for children
+* V1.92 Ticking issue while column resizing solved, Pane positions are saved again
+* V1.91 Filtering works now with comments as well
+* V1.9 Added "tick / untick all tasks". Reworked tags list: Added tags from ticked tasks to tag list
+* V1.84 Fixed [no date] entry for children
 
 
 
