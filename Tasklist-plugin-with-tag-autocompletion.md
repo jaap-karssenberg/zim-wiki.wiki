@@ -63,6 +63,8 @@ Click this link and save the page as a file into the plugins folder of Zim Wiki
 
 Within Windows, the plugins folder is here (Zim Version > 0.62): %appdata% and then \Roaming\zim\data\zim\plugins
 
+**Note**: If you are already using the Tasklist plugin (and want to update to this version), after copying the new file to the plugins directory and restarting Zim, you have to disable and then re-enable the Tasklist plugin (in the preferences) to initiate an index rebuild. This is necessary because an additional table was added to the index. This will avoid the "key error" message. [Source.](https://lists.launchpad.net/zim-wiki/msg04185.html)
+
 
 [go back](https://github.com/jaap-karssenberg/zim-wiki/wiki/Plugins)
 ***
