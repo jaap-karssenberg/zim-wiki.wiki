@@ -6,3 +6,8 @@ Template to export your Zim notebook as a responsive/adaptive website that can b
 
 ### Ecodiv-mobile
 Template to export your Zim notebook as a website with mobile theme. Build with jquerymobile to create a website with a focus on mobile devices, but which will also look good on the desktop. The template offers some pointers to customize the design to fit the users need. For more information or to download the template, go to the [github page](https://github.com/ecodiv/ZIM-templates). 
+
+### ResponsivePivot
+Responsive HTML template for exporting Zim Desktop Wiki notebooks that are viewable on various screen sizes, from mobile to desktop. Intuitive "Pivot" control menu for tree navigation with CSS3 animations.
+- [Source](https://github.com/scar45/ResponsivePivot)
+- [Demo](https://scar45.github.io/ResponsivePivot)
