@@ -25,3 +25,4 @@ Most plugins listed below need to be manually copied to the Zim plugins folder. 
 * [IconTags Plugin](https://github.com/Pl-M/zim-icontags-plugin)
 * [bobscalc Plugin](https://github.com/Osndok/zim-plugin-bobscalc)
 * [Recent Pages Plugin](https://github.com/rockiger/recentpages)
+* [Google tasks plugin](https://github.com/e3rd/zim-plugin-googletasks/)
