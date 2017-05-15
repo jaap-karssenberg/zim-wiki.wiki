@@ -1,3 +1,12 @@
+# Information on zim 0.66
+Please note that the task list plugin within **zim 0.66** does not have the additional features implemented
+which are described here!
+
+I'm working on updating the plugins to work with zim 0.66 or greater.
+***
+
+
+
 I added an extra tag entry field with auto completion into the tasklist plugin which makes it easier to select tags.
 
 In addition you can now select several tags by using the STRG key. Keep STRG pressed and multi select with the mouse.
