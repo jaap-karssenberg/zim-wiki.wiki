@@ -68,7 +68,7 @@ The comments are now collected and displayed within the task list plugin.
 Click this link and save the page as a file into the plugins folder of Zim Wiki
 
 
-[Task list plugin](https://bugs.launchpad.net/zim/+bug/1349906/+attachment/4844571/+files/tasklist.py) (for ZimWiki >= V0.61)
+[Task list plugin](https://gist.github.com/muguu/1d5910ef05259595fe49cde4c9db9d39#file-tasklist-py) (for ZimWiki >= V0.61)
 
 Within Windows, the plugins folder is here (Zim Version > 0.62): %appdata% and then \Roaming\zim\data\zim\plugins
 
