@@ -2,4 +2,4 @@
 
 Problem: zim does crash after selecting the notebook which it should open
 
-Fix: Start ZIM with the argument standalone: zim.py --standalone
+Fix: Start ZIM with the argument standalone: _zim.py --standalone_
