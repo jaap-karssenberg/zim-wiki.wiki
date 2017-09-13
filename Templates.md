@@ -11,3 +11,8 @@ Template to export your Zim notebook as a website with mobile theme. Build with 
 Responsive HTML template for exporting Zim Desktop Wiki notebooks that are viewable on various screen sizes, from mobile to desktop. Intuitive "Pivot" control menu for tree navigation with CSS3 animations.
 - [Source](https://github.com/scar45/ResponsivePivot)
 - [Demo](https://scar45.github.io/ResponsivePivot)
+
+### VectorWiktor
+A Wikipedia-like HTML template for creating static sites with Zim. Not responsive, but neither is Wikipedia.
+- [Demo](https://iamhow.com)
+- [Source and instructions](https://github.com/alexivkin/VectorWiktor)
