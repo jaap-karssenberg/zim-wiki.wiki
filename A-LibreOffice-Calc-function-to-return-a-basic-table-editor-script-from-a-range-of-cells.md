@@ -28,4 +28,4 @@ Then a simple formula like *=RANGETOZIM(A1:C4)*returns a result like:
     |value5|value6|2|
 
 Which should be copied and *Paste Only* as *Text* for embedding in
-*Zim*. Don't forget to CTRL+R to render the Table Editor widget.
+*Zim*. Don't forget to CTRL+R to render the *Table Editor* widget.
