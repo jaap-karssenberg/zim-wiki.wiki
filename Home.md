@@ -36,6 +36,7 @@ _Do **NOT** use this wiki to ask questions, we have a [mailing list](https://lau
 * Using zim to:
   * [[Build a Website]]
   * [[Build a Responsive Web Site]]
+  * [[Host a website on GitLab Pages]]
   * [[Getting Things Done]]
   * [Store Encrypted and Synchonized passwords](http://www.glump.net/howto/desktop/encrypted-and-remotely-synced-password-list-with-zim-desktop-wiki-and-friends)
 
