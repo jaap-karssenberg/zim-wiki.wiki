@@ -14,8 +14,12 @@ So instead of searching through your pages and manually adding the dedicated pag
 [see further Information on launchpad]
 (https://bugs.launchpad.net/zim/+bug/1363184)
 
-[Search tagged pages for Zim >0.61]
+[Search tagged pages for Zim >0.61 und <= 0.66]
 (https://gist.github.com/muguu/675d229ef59ec26c8e49780c688c3ae0#file-search_tagged_pages-py)
+
+[Search tagged pages for Zim > 0.66]
+https://gist.github.com/muguu/ebc641fce65fb4cccd63385b96f59e07#file-find_tagged_pages-py
+
 
 Within Windows, the plugins folder is here (Zim Version > 0.62): %appdata% and then \Roaming\zim\data\zim\plugins
 
