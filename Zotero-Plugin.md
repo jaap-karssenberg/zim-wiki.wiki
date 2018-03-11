@@ -11,7 +11,7 @@ Note that you will need to install `zotxt` (https://github.com/egh/zotxt) plugin
 How does it work?
 -----------------
 
-Press `<Shift>-<Control>-I` or go to Insert -> Citations. A dialog will open up, where you can enter your query to search for items in your Zotero collection. After pressing `GO`, all the matching items will be added into your Zim Wiki.
+Press `<Control>-<Alt>-I` or go to Insert -> Citations. A dialog will open up, where you can enter your query to search for items in your Zotero collection. After pressing `GO`, all the matching items will be added into your Zim Wiki.
 
 Handling zotero:// Links
 ------------------------
