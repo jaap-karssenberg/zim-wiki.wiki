@@ -14,7 +14,7 @@ _Do **NOT** use this wiki to ask questions, we have a [mailing list](https://lau
   * [[Additional plugins|Plugins]]
   * [[Additional templates|Templates]]
 * How to:
-  * [[Install-the-full-Zim-Desktop-Wiki-Suite-on-Windows|Install the full Zim Desktop Wiki Suite on Windows]]
+  * [[Install the full Zim Desktop Wiki Suite on Windows|Install-the-full-Zim-Desktop-Wiki-Suite-on-Windows]]
   * [[Workaround to start ZIM on OS X Sierra|Sierra Workaround]]
   * [[Sync Notebooks between computers|Sync Notebooks]]
   * [[Use a Remote Notebook|Remote Notebooks]]
