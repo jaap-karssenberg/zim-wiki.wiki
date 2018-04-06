@@ -11,7 +11,7 @@ I use the next method, for years, I always using the default install paths and c
 
 4. Install **pypiwin32** dependencies with pip, use the next command in Terminal: ``pip install pypiwin32``
 
-5. Download and extract **Zim** (<http://zim-wiki.org/downloads/>). I always extracting to *C:\Program Files (x86)\Zim Desktop Wiki\* folder.
+5. Download and extract **Zim** (<http://zim-wiki.org/downloads/>). I always extracting to _C:\Program Files (x86)\Zim Desktop Wiki\_ folder.
 
 6. If you need up-to-date localization, you can download it from Launchpad (<https://translations.launchpad.net/zim/pyzim>), it depends on how often updating localization that you use. Extract them to translation folder of Zim, and run the following command in Zim directory: ``python setup.py build_trans``
 
@@ -73,7 +73,7 @@ I use the next method, for years, I always using the default install paths and c
 
     d. Select SpellChecker plugin in Zim (it should be selectable yet), click to Configure and add the language code to the plugin.
 
-    e. For using spellchecking during editing, click the Spellchecking button on the toolbar, or hit <F7>.
+    e. For using spellchecking during editing, click the Spellchecking button on the toolbar, or hit ''F7''.
 
     f. You can install both way, if system has installed PyGtkSpellCheck and PyGtkSpell, zim will prefer PyGtkSpellCheck.
 
