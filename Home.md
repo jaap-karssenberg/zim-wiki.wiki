@@ -22,7 +22,7 @@ _Do **NOT** use this wiki to ask questions, we have a [mailing list](https://lau
   * [[Autostart zim in the system tray|autostart]]
   * [[Install latest zim version from PPA on Ubuntu|Ubuntu PPA]]
   * [[Set the language for the portable version]]
-  * [[Create Tables Using Graphviz]]
+  * [[Create tables using graphviz (deprecated)]]
   * [[Create a table using LibreOffice, OpenOffice or Excel]]
   * [[Set a dark theme and background]]
   * [[Install spell checking on windows]]
