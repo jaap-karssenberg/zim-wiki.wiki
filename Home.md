@@ -31,7 +31,7 @@ _Do **NOT** use this wiki to ask questions, we have a [mailing list](https://lau
   * [[Launch .txt File In Windows Using Zim or WordPad]]
   * [Define custom keybindings/shortcuts](https://github.com/jaap-karssenberg/zim-wiki/wiki/Defining-custom-keybindings)
   * [[Fix Fuzzy or Blurry Text in Windows]]
-  * [[Fallback Font & Larger Checkbox]]
+  * [[Fallback Font & Larger Checkbox|Fallback-Font-&-Larger-Checkbox]]
   * [[Create Hyperlinks to Outlook Messages in Zim]]
   * [[Install Zim under Cygwin]]
 * Using zim to:
