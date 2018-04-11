@@ -1,4 +1,4 @@
-Here is the closest thing to an idiots guide I can offer. This works under Windows XP, Windows 7, Windows 8, Windows 8.1 and Windows 10 too.
+Here is the closest thing to an idiots guide I can offer. This works under Windows XP, Windows 7, Windows 8, Windows 8.1 and also on Windows 10.
 
 I use the next method, for years, I always using the default install paths and configuration, if I do not write otherwise:
 
@@ -11,7 +11,7 @@ I use the next method, for years, I always using the default install paths and c
 
 4. Install **pypiwin32** dependencies with pip, use the next command in Terminal: ``pip install pypiwin32``
 
-5. Download and extract **Zim** (<http://zim-wiki.org/downloads/>). I always extracting to _C:\Program Files (x86)\Zim Desktop Wiki\_ folder.
+5. Download and extract **Zim** (<http://zim-wiki.org/downloads/>). I always extracting to *C:\Program Files (x86)\Zim Desktop Wiki* folder.
 
 6. If you need up-to-date localization, you can download it from Launchpad (<https://translations.launchpad.net/zim/pyzim>), it depends on how often updating localization that you use. Extract them to translation folder of Zim, and run the following command in Zim directory: ``python setup.py build_trans``
 
@@ -39,7 +39,7 @@ I use the next method, for years, I always using the default install paths and c
 
 	i. **Bazaar** - <http://bazaar.canonical.com/> (Add to path: *C:\Program Files (x86)\Bazaar*) (Version Control plugin - **optional, install only if you use**)
 
-	j. **Fossil** - <https://www.fossil-scm.org/index.html/doc/trunk/www/index.wiki> (Add to path: *C:\Program Files (x86)\Fossil*) (Version Control plugin - **optional, install only if you use**)
+	j. **Fossil** - <https://www.fossil-scm.org/index.html/doc/trunk/www/index.wiki> (Extract it to *C:\Program Files (x86)\Fossil* folder, and add to path: *C:\Program Files (x86)\Fossil*) (Version Control plugin - **optional, install only if you use**)
 
 10. For Insert Sequence Diagram plugin, you need **seqdiag** python library, you can install it using pip: ``pip install seqdiag``
 
@@ -47,7 +47,7 @@ I use the next method, for years, I always using the default install paths and c
 
 	a. Download and install **Java JRE** (<http://java.com/>)
 
-	b. Download **Ditaa** (<http://ditaa.sourceforge.net/>) and extract it.
+	b. Download **Ditaa** (<http://ditaa.sourceforge.net/>) and extract it to *C:\Program Files (x86)\Ditaa* folder
 
 	c. Open *C:\Program Files (x86)\Zim Desktop Wiki\zim\plugins\ditaaeditor.py* file with a text editor (Notepad++), and replace ``dotcmd = ('ditaa')`` to ``dotcmd = ('java -jar "C:\\Program Files (x86)\\Ditaa\\ditaa0_9.jar"')``
 
