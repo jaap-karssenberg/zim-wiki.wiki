@@ -31,7 +31,7 @@ I use the next method, for years, I always using the default install paths and c
 
     e. **GraphViz** - <http://www.graphviz.org> (Add to path: *C:\Program Files (x86)\Graphviz2.38\bin*) (Insert Diagram plugin)
 
-    f. **MikTex** - <http://www.miktex.org> (Add to path: *C:\Program Files\MiKTeX 2.9\miktex\bin*) (Insert Equation plugin) (**Notes:** If you have problems with Equation editor, maybe you will also need the zhmetrics latex package which doesnt come default with miktex or other latex proccessors, but installable using MiKTeX Package Manager)
+    f. **MikTex** - <http://www.miktex.org> (Add to path: *C:\Program Files\MiKTeX 2.9\miktex\bin*) (Insert Equation plugin) (**Notes:** If you have problems with Equation editor, maybe you will also need the zhmetrics latex package which doesnt come default with miktex or other latex proccessors, but installable using MiKTeX Package Manager. Check this bugreport: https://bugs.launchpad.net/zim/+bug/1237909)
 
     g. **Git** - <http://git-scm.com/> (Add to path: *C:\Program Files\Git\bin*) (Version Control plugin - **optional, install only if you use**)
     
