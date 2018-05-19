@@ -16,3 +16,9 @@ Responsive HTML template for exporting Zim Desktop Wiki notebooks that are viewa
 A Wikipedia-like HTML template for creating static sites with Zim. Not responsive, but neither is Wikipedia.
 - [Demo](https://iamhow.com)
 - [Source and instructions](https://github.com/alexivkin/VectorWiktor)
+
+### AltDefault
+The default html export template, but with different checkbox icons
+- [Source and instructions](https://github.com/ecodiv/ZIM-templates/tree/master/AltDefault)
+
+
