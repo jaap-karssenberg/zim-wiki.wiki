@@ -17,7 +17,7 @@ I use the next method, for years, I always using the default install paths and c
 
 7. Add a new environment variable, called LANG, and set to language tag which you want to use (hu_HU for hungarian, en_GB or en_US to english, and so on...).
 
-8. Running zim.py from Zim directory, in my case I use next command: ``C:\Python27\pythonw.exe "C:\Program Files (x86)\Zim Desktop Wiki\zim.py" --standalone`` If it is running, you can create them to a shortcut just right-click to desktop, choose *New\Shortcut* and add the used command to the pop-up window.
+8. Running zim.py from Zim directory, in my case I use next command: ``C:\Python27\pythonw.exe "C:\Program Files (x86)\Zim Desktop Wiki\zim.py" --standalone`` If it is running, you can create them to a shortcut just right-click to desktop, choose *New\Shortcut* and add the used command to the pop-up window. (Note: Jaap recommends using --standalone argument, but in my experience, Zim is more faster and displaying only one trayicon if I'm using multiple notebooks without --standalone. Just try it free.)
 
 9. If you want to use plugins you need installing following softwares, and add them to the PATH:
 
