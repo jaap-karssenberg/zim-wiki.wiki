@@ -128,8 +128,10 @@ def main():
 			create_date = "Not found"
 			print "create-date: could not be found"
 
-# --- Match folder (tomboy version > 0.3) ------------------------------------- 
-		match = re.search(r'.*<tag>system:notebook:(.+)</tag>',longline,re.S)
+# --- Match folder (tomboy version > 0.3) -------------------------------------
+# 2018-07-28: vrubiolo: non-greedy modifier for '+' is here to support nested tags 
+# (too much is matched otherwise and the potential mkdir() below for folder creation fails)
+		match = re.search(r'.*<tag>system:notebook:(.+?)</tag>',longline,re.S)
 		if match:
 			folder = match.group(1)
 		else:
