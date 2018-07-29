@@ -2,7 +2,7 @@
 
 **by: Bengt J. Olsson, updated: April 2008**
 
-Python script to convert Tomboy notes to zim.
+Python script to convert Tomboy notes to zim. It has been successfully used to import Gnote notes into Zim (they use the same format as Tomboy).
 
 **Website:** http://blafs.com/diverse.html
 
