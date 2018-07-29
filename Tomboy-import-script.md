@@ -1,4 +1,4 @@
-# Tomboy 2 Zim
+# Tomboy/Gnote 2 Zim
 
 **by: Bengt J. Olsson, updated: April 2008**
 
