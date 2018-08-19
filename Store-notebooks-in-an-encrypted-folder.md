@@ -57,3 +57,6 @@ Here is an automated solution for that in Linux : http://dotpad.blogspot.in/2012
 
 ### UPDATE (2018-05-01):
 Truecrypt is now no longer maintained. This method will still work, but adapt it to be used with **Veracrypt** : the Truecrypt alternative.
+
+The method in the above-linked blog post uses a bash shell to manage Truecrypt/Veracrypt and Zim. The following gist does the same but uses a Python script instead:
+https://gist.github.com/jorgsk/721f15d03d21a847a0bfa9f4f4df60e6
