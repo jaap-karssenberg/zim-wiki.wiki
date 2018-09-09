@@ -7,6 +7,6 @@ Make a custom tool with command:
 
 Note the quotes used around the 1st argument, and also the forward slashes throughout. 
 
-Now the [auto hotkey](https://autohotkey.com/) script. (yes, my anti-virus tool doesn't like ahk either)
+The [auto hotkey](https://autohotkey.com/) script: [zim-launch-misc.ahk](https://github.com/davide-trellis/hacks/tree/master/zim-wiki/custom-tools). (yes, my anti-virus tool doesn't like ahk either)
 
-Well I can't paste this directly, so I will put it on git somewhere and give a link...
+
