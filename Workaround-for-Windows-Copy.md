@@ -1,12 +1,13 @@
+With the current Zim, 0.68 windows, there is a nasty bug that comes from the underlying GTK libraries that makes copy/paste stop working (i.e. you press ctrl-c in zim but it doesn't actually copy selected text). Normally I just restart zim to work around it, but sometimes it gets into a state where even doing that offers little relief. After suffering with this for years, I made a custom script, [zim-launch-misc.ahk](https://github.com/davide-trellis/hacks/tree/master/zim-wiki/custom-tools) to do the "copy" part.
 
-Need to put a few sentences here about the technical reasons why in windows, the copy/paste operation stops working with the current version of zim's UI libraries. After suffering with this for years, I tried my hand making a custom script to do the "copy" part and got something working. If you are not having this problem (you press ctrl-c in zim but it doesn't actually copy selected text), then you are lucky, or on Linux.
+The script relies on [auto hotkey](https://autohotkey.com/), and yes, I have to put an exception into my anti-virus software to install it, but I've been using it for many years.
 
-Make a custom tool with command: 
+After installing auto hotkey, and putting the script somewhere, make a custom tool in Zim and paste a version of this command: 
 
-`"C:/Program Files/AutoHotkey/autohotkey.exe" C:/Users/desposito/Documents/autohotkey/zim-custom-tools/zim-launch-misc.ahk copy-work-around %T`
+`"C:/Program Files/AutoHotkey/autohotkey.exe" C:/Users/userxxxx/Documents/autohotkey/zim-custom-tools/zim-launch-misc.ahk copy-work-around %T`
 
-Note the quotes used around the 1st argument, and also the forward slashes throughout. 
+* The text "copy-work-around" gets passed to the launching tool to instruct it what operation to run. 
+* For the 1st argument, having autohotkey.exe, note the quotes used, and also the forward slashes. I suspect backslashes won't work here. 
 
-The [auto hotkey](https://autohotkey.com/) script: [zim-launch-misc.ahk](https://github.com/davide-trellis/hacks/tree/master/zim-wiki/custom-tools). (yes, my anti-virus tool doesn't like ahk either)
 
 
