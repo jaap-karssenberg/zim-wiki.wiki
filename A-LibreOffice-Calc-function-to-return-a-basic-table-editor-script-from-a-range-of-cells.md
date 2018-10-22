@@ -20,7 +20,7 @@ spreadsheet ranges in Zim as an editable table rather than as an image
          RangeToZim = rText
      End Function REM RangeToZim
 
-Then a simple formula like *=RANGETOZIM(A1:C4)*returns a result like:
+Then a simple formula like `=RANGETOZIM(A1:C4)` returns a result like:
 
     |column1|column2|count|
     |value1|value2|2|
