@@ -1,5 +1,4 @@
-This article is not about how to install Zim on mac.
-However, I think the easiest way to use to install Zim is using brew:
+This article is not about how to install Zim on mac.<br/>However, I think the easiest way to install Zim is using brew:
 `brew install zim`
 
 This is just a [wrapper app for Zim](https://github.com/jaap-karssenberg/zim-desktop-wiki/issues/262) so that you can keep it in the launcher and open it as a native Mac OSX app.
@@ -21,7 +20,7 @@ $> cat ./Zim.app/Contents/MacOS/Zim
 export LANG=en_CA.UTF-8
 exec /usr/local/bin/zim;
 ```
-_You might want to modify the local environment._ 
+_You might want to modify the local environment._<br/>
 _To do this change the value of LANG (modify: export LANG=en_CA.UTF-8)_
 ```
 $> cat ./Zim.app/Contents/Info.plist
