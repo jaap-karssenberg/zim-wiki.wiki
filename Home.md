@@ -30,6 +30,7 @@ _Do **NOT** use this wiki to ask questions, we have a [mailing list](https://lau
   * [[Install spell checking on windows]]
   * [[Install gtksourceview2 on Windows and Linux for Source View plugin]]
   * [[Install on OS X using Platypus]]
+  * [[Mac OSX App (wrapper)]]
   * [[Launch .txt File In Windows Using Zim or WordPad]]
   * [Define custom keybindings/shortcuts](https://github.com/jaap-karssenberg/zim-wiki/wiki/Defining-custom-keybindings)
   * [[Fix Fuzzy or Blurry Text in Windows]]
