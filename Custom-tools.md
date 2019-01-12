@@ -14,3 +14,4 @@ To define a custom tool go to _Tools_ -> _Custom Tools_ in the menu.
 * [[Workaround for Windows Copy]]
 * Generate list of headlines: [hl-lister.sh custom tool](https://github.com/jaap-karssenberg/zim-wiki/wiki/Create-a-list-of-headlines)
 * Generate list of subnotes: [sub-lister.sh custom tool](https://github.com/jaap-karssenberg/zim-wiki/wiki/Create-a-list-of-subnotes)
+* Generate list of subnotes with headlines: [sub-hl-lister.sh custom tool](https://github.com/jaap-karssenberg/zim-wiki/wiki/Create-a-list-of-subnotes-with-headlines)
