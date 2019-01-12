@@ -13,4 +13,4 @@ To define a custom tool go to _Tools_ -> _Custom Tools_ in the menu.
 * Count words in all pages of a branch of the Notebook, useful for Novel writer: [count_word.sh custom tool](https://github.com/Sylvain303/zim-wiki/tree/master/custom_tools/count_words)
 * [[Workaround for Windows Copy]]
 * Generate list of headlines: [hl-lister.sh custom tool](https://github.com/jaap-karssenberg/zim-wiki/wiki/Create-a-list-of-headlines)
-
+* Generate list of subnotes: [sub-lister.sh custom tool](https://github.com/jaap-karssenberg/zim-wiki/wiki/Create-a-list-of-subnotes)
