@@ -19,6 +19,7 @@ Most plugins listed below need to be manually copied to the Zim plugins folder. 
 * [[Theme-manager-(Windows-Version-of-Zim)]]
 * [[Task-comment-plugin]]
 * [Instant search plugin](https://github.com/e3rd/zim-plugin-instantsearch/)
+* [Tag autocomplete](https://github.com/gesellkammer/zim-plugins) (works for Zim >= 0.70)
 * [Journal "now" button](https://github.com/Osndok/zim-plugin-nowbutton/)
 * [Scroll to line Plugin](https://github.com/Pl-M/zim-scrolltoline-plugin)
 * [CLI "append" plugin](https://github.com/Osndok/zim-plugin-append)
