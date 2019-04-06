@@ -2,29 +2,32 @@
 
 Best resource to start is the  notebook in the zim source code. Also please have a look at the standard plugins to understand how things are done.
 
-Most plugins listed below need to be manually copied to the Zim plugins folder. On Linux, this folder can be found **`~/.local/share/zim/plugins`** (look in your home folder after enabling 'show hidden files'). If it isn't there, you should create the folder yourself.
+Most plugins listed below need to be manually copied to the zim plugins folder. On Linux, this folder can be found **`~/.local/share/zim/plugins`** (look in your home folder after enabling 'show hidden files'). If it isn't there, you should create the folder yourself.
 
 
-## Extra plugins
+## Third party plugins
 
-* [[Gnome Shell Search Plugin]]
-* [[Due date Plugin]]
-* [[Autocompletion Plugin]]
-* [[Search tagged pages]]
-* [[Tasklist plugin with tag autocompletion]]
-* [[Mendeley Plugin]]
-* [[TreeMap Plugin (converted-Text2mindmap-custom-tool)]]
-* [[Crypt Selection Plugin]]
-* [[Convert2tags2mail-plugin]]
-* [[Theme-manager-(Windows-Version-of-Zim)]]
-* [[Task-comment-plugin]]
-* [Instant search plugin](https://github.com/e3rd/zim-plugin-instantsearch/)
-* [Tag autocomplete](https://github.com/gesellkammer/zim-plugins) (works for Zim >= 0.70)
-* [Journal "now" button](https://github.com/Osndok/zim-plugin-nowbutton/)
-* [Scroll to line Plugin](https://github.com/Pl-M/zim-scrolltoline-plugin)
-* [CLI "append" plugin](https://github.com/Osndok/zim-plugin-append)
-* [IconTags Plugin](https://github.com/Pl-M/zim-icontags-plugin)
 * [bobscalc Plugin](https://github.com/Osndok/zim-plugin-bobscalc)
+* [CLI "append" Plugin](https://github.com/Osndok/zim-plugin-append)
+* [[Crypt Selection Plugin]]
+* [[Due Date Plugin]]
+* [[Firefox Plugin]]
+* [[Gnome Shell Search Plugin]]
+* [Google Tasks Plugin](https://github.com/e3rd/zim-plugin-googletasks/)
+* [Instant Search Plugin](https://github.com/e3rd/zim-plugin-instantsearch/)
+* [Journal "now" Button Plugin](https://github.com/Osndok/zim-plugin-nowbutton/)
+* [[Mendeley Plugin]]
 * [Recent Pages Plugin](https://github.com/rockiger/recentpages)
-* [Google tasks plugin](https://github.com/e3rd/zim-plugin-googletasks/)
+* [Scroll to Line Plugin](https://github.com/Pl-M/zim-scrolltoline-plugin)
+* [[Task Comment Plugin|Task-comment-Plugin]]
+* [[Tasklist Plugin with Tag Autocompletion|Tasklist Plugin with tag autocompletion]]
+* [[Theme Manager (Windows)|Theme-manager-(Windows-Version-of-Zim)]]
+* [[TreeMap Plugin (converted-Text2mindmap-custom-tool)]]
 * [[Zotero Plugin]]
+
+### Tags
+* [[Convert2tags2mail Plugin|Convert2tags2mail-plugin]]
+* [IconTags Plugin](https://github.com/Pl-M/zim-icontags-plugin)
+* [[Search Tagged Pages Plugin|Search tagged pages]]
+* [Tag Autocompletion Plugin](https://github.com/gesellkammer/zim-plugins) (for Zim >= 0.70)
+* [[Tag Autocompletion Plugin|Autocompletion Plugin]] (for Zim < 0.70)
