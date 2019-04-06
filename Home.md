@@ -8,11 +8,10 @@ _Do **NOT** use this wiki to ask questions, we have a [mailing list](https://lau
 
 ## Content
 * Third party add-ons and tools:
-  * [[Firefox Plugin]]
-  * [[Conversion Scripts]]
+  * [[Plugins|Plugins]]
   * [[Custom Tools]]
-  * [[Additional plugins|Plugins]]
-  * [[Additional templates|Templates]]
+  * [[Conversion Scripts]]
+  * [[Templates|Templates]]
 * How to:
   * [[Install the full Zim Desktop Wiki Suite on Windows|Install-the-full-Zim-Desktop-Wiki-Suite-on-Windows]]
   * [[How to Build Zim Desktop Wiki on Windows|https://github.com/jaap-karssenberg/zim-desktop-wiki/blob/master/windows/README-BUILD-win32.txt]]
