@@ -16,7 +16,8 @@ For the sake of completeness I will list *_danmou's_ guide at the bottom of this
 
 ## The Bash Script
 Project: [https://github.com/ashleycawley/Convert-HTML-to-ZimWiki](https://github.com/ashleycawley/Convert-HTML-to-ZimWiki).
-```#!/bin/bash
+```
+#!/bin/bash
 
 # Author: Ashley Cawley // ash@ashleycawley.co.uk // @ashleycawley
 #
@@ -175,7 +176,6 @@ find $ONENOTE_EXPORT_FOLDER -type f -name "*.html" -delete
 
 # Resets $IFS this changes the delimiter that arrays use from new lines (\n) back to just spaces (which is what it normally is)
 IFS=$SAVEIFS
-
 ```
 
 ## Exporting OneNote Notebooks from Azure API
