@@ -11,7 +11,7 @@ First, make sure you have ``openssh-server`` and ``zim`` installed on the **remo
 
 * ``ssh-keygen``
 
-Use the defaults and leave the 'passphrase' field empty. (Or learn how to use an [ssh key agent](http://mah.everybody.org/docs/ssh|ssh key agent).)
+Use the defaults and leave the 'passphrase' field empty. (Or learn how to use an [ssh key agent](http://mah.everybody.org/docs/ssh).)
 
 Install it on the remote host:
 
