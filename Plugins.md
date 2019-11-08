@@ -23,6 +23,7 @@ Most plugins listed below need to be manually copied to the zim plugins folder. 
 * [[Tasklist Plugin with Tag Autocompletion|Tasklist Plugin with tag autocompletion]]
 * [[Theme Manager (Windows)|Theme-manager-(Windows-Version-of-Zim)]]
 * [[TreeMap Plugin (converted-Text2mindmap-custom-tool)]]
+* [[UML Diagrams Plugin]]
 * [[Zotero Plugin]]
 
 ### Tags
