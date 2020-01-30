@@ -1,6 +1,4 @@
-Here is the closest thing to an idiots guide I can offer. This works under Windows XP, Windows 7, Windows 8, Windows 8.1 and also on Windows 10.
-
-I use the next method, for years, I always using the default install paths and configuration, if I do not write otherwise:
+I use the next method for years, I always use the default install paths and configuration, if I do not write otherwise. Tested with Windows XP, Windows 7, Windows 8, Windows 8.1 and also on Windows 10.
 
 
 1. Install **Python 2** (<https://www.python.org/>), during the installation check *Add python.exe to PATH* option, or add to python.exe to the path manually.
