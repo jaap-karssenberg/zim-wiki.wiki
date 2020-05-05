@@ -60,3 +60,8 @@ Truecrypt is now no longer maintained. This method will still work, but adapt it
 
 The method in the above-linked blog post uses a bash shell to manage Truecrypt/Veracrypt and Zim. The following gist does the same but uses a Python script instead:
 https://gist.github.com/jorgsk/721f15d03d21a847a0bfa9f4f4df60e6
+
+# Important Considerations when Encrypting Notebooks
+In this section, we will be enlisting some important considerations and safety measures one should take while using encrypting notebooks:
+
+* Do the `shared=False` setting inside your `notebook.zim` file for your notebook. This disables storing your notebook's cache in a shared location (outside of your encrypted notebook). See the issue: https://github.com/zim-desktop-wiki/zim-desktop-wiki/issues/1069
