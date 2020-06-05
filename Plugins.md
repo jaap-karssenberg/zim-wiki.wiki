@@ -8,6 +8,7 @@ Most plugins listed below need to be manually copied to the zim plugins folder. 
 ## Third party plugins
 
 * [bobscalc Plugin](https://github.com/Osndok/zim-plugin-bobscalc)
+* [Copy Rich Plugin](https://github.com/e3rd/zim-plugin-copy-rich)
 * [CLI "append" Plugin](https://github.com/Osndok/zim-plugin-append)
 * [[Crypt Selection Plugin]]
 * [[Due Date Plugin]]
