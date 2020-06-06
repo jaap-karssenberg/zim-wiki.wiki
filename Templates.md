@@ -21,4 +21,7 @@ A Wikipedia-like HTML template for creating static sites with Zim. Not responsiv
 The default html export template, but with different checkbox icons
 - [Source and instructions](https://github.com/ecodiv/ZIM-templates/tree/master/AltDefault)
 
-
+### Ecodiv-mobile-withtoc
+A fork of the Ecodiv-mobile template adding a dynamically generated table of contents from headers in the document and a few other styling improvements for Zim 0.67.
+- [Source](https://github.com/lrq3000/ZIM-templates)
+- [Demo](https://lrq3000.github.io/non24article/SleepNon24.html)
