@@ -10,6 +10,8 @@ UPDATE MARCH 13, 2018 - This script was written with Python2, not the current Py
 
 2018-07-28: vrubiolo: successfully imported 51 Gnote notes into Zim (from Gnote 3.24.1 in Fedora 26, Tomboy format v0.3). Script needed a fix when a note has multiple tags (would backtrace otherwise, see below). Import went well overall, only issue is that nested bullets are not supported (import script flattens them out) so you might have to spend quite some time reorganizing your notes bullet points of you use such constructs. Thanks a lot otherwise for the script, I am happy to be in the Zim world now, there is so much more functionality (and stability too)!
 
+2020-06-13: Fixed `/home/myusername/folder/anotherfolder/tomboyfolder/` problem in the following code.  If you are looking for a clean python3 ported code, see https://github.com/osamuaoki/tzim .  It now understands new default paths such as `~/.local/share/gnote` and `~/.local/share/tomboy`.
+
 ## The script
 
 ```python
