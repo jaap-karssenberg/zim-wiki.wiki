@@ -69,7 +69,7 @@ def main():
 	if tomboynotes == "":
 		tomboynotes = os.path.expanduser('~')
 		tomboynotes += '/.tomboy/'
-	if not tomboynotes.rstrip == '/':
+	if not tomboynotes.rstrip()[-1] == '/':
 		tomboynotes += '/*.note'
 	else:
 		tomboynotes += '*.note'
