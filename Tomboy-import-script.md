@@ -4,7 +4,7 @@
 
 Python script to convert Tomboy notes to zim. It has been successfully used to import Gnote notes into Zim (they use the same format as Tomboy).
 
-**Website:** http://blafs.com/diverse.html
+**Website:** http://blafs.com/diverse.html  (dead link as of 2020-06-13)
 
 UPDATE MARCH 13, 2018 - This script was written with Python2, not the current Python3. If you have both installed on your computer, change the first line from `#!/usr/bin/python ` to `#!/usr/bin/python2 ` to force the script to use python2 and work.  Additionally, when you are typing in the directory that contains your Tomboy notes, it may not work if you end the folder path with `/`.  So, for me, `/home/myusername/folder/anotherfolder/tomboyfolder` works, but `/home/myusername/folder/anotherfolder/tomboyfolder/` does not work.  I did have to do some cleanup because zim's notes format has changed since this tool was written, but it seems like everything was converted well.  Olsson made a great tool!
 
