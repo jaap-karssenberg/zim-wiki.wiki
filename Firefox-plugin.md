@@ -6,6 +6,7 @@ At this moment there are two firefox plugins for zim. Both allow selections of w
 
 I update my distro to 20.04 and not work. Fix this...
 #!/usr/bin/python -> #!/usr/bin/python3 on file ~/.local/share/zim/plugins/zimclip/zimclip.py
+restart zim...
 
 ## zim capture
 
