@@ -1,4 +1,4 @@
-The following scripts are available to import data into zim
+# These first scripts are available to import data into zim
 
 **_Always keep a backup of the original data and check the conversion went OK when using one of these scripts_**
 
@@ -14,3 +14,5 @@ Converting from other formats to ZimWiki can also be performed from a larger num
 
 See https://pandoc.org/ for more formats and documentation.
 
+# The following script converts from ZimWiki to VimWiki
+https://github.com/BehindTheBrain/wiki-template/blob/master/vimwiki/zim2vim.py
