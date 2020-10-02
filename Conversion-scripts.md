@@ -16,4 +16,4 @@ See https://pandoc.org/ for more formats and documentation.
 
 # The following script converts from ZimWiki to VimWiki
 Note: this includes full functionality from zim tasks to taskwarrior, and vimwiki taskwarrior.
-https://github.com/BehindTheBrain/wiki-template/blob/master/vimwiki/zim2vim.py
+[zim2vim](https://github.com/BehindTheBrain/wiki-template/blob/master/vimwiki/zim2vim.py)
