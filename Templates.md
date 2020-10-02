@@ -4,7 +4,9 @@
 This is the only template that actually includes both a hierarchical index (as Zim does) and a ToC (as Zim boes).
 It also includes code-language specific highlighting in HTML export. 
 Besides that, it's about like ZeroFiveEight.
+
 Demo: https://behindthebrain.github.io/wiki-template/
+
 Template: https://github.com/BehindTheBrain/wiki-template/blob/master/html_scripts_templates/ZeroFiveEight_mono_ToC_navbar_left.html
 
 ### Eight-Five-Zero
