@@ -12,3 +12,4 @@ These templates and others are available from the ['Third party templates' page]
 
 Look at the [Templates](http://zim-wiki.org/manual/Help/Templates.html) page in the manual for instructions for adding a 3rd-party template. See [Config Files](http://zim-wiki.org/manual/Help/Config_Files.html) for the correct path in Windows.
 
+If you want an interactive ToC, in addition to the Index hierarchy, then see ZeroFiveEight_mono_ToC_navbar_left in ['Third party templates' page](https://github.com/jaap-karssenberg/zim-wiki/wiki/Templates)
