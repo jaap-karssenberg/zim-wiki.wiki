@@ -1,4 +1,12 @@
 ## Third-party html export templates
+
+### ZeroFiveEight_mono_ToC_navbar_left
+This is the only template that actually includes both a hierarchical index (as Zim does) and a ToC (as Zim boes).
+It also includes code-language specific highlighting in HTML export. 
+Besides that, it's about like ZeroFiveEight.
+Demo: https://behindthebrain.github.io/wiki-template/
+Template: https://github.com/BehindTheBrain/wiki-template/blob/master/html_scripts_templates/ZeroFiveEight_mono_ToC_navbar_left.html
+
 ### Eight-Five-Zero
 A template for exporting content from the Zim program as a website. It is designed to be responsive for viewing in all devices. Specifically, it is designed as "mobile-first," (dropping navigation to the bottom of the screen), and will only enable right-side navigation if the device is of significant width and in landscape mode. Available on [github](https://github.com/jrm4/Eight-Five-Zero)
 ### Ecodiv-responsive
