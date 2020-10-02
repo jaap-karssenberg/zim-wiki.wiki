@@ -1,7 +1,7 @@
 ## Third-party html export templates
 
 ### ZeroFiveEight_mono_ToC_navbar_left
-This is the only template that actually includes both a hierarchical index (as Zim does) and a ToC (as Zim boes).
+This is the only template that actually includes both a hierarchical index (as Zim does) and a ToC (as Zim does).
 It also includes code-language specific highlighting in HTML export. 
 Besides that, it's about like ZeroFiveEight. See the 
 [Demo](https://behindthebrain.github.io/wiki-template/) and
