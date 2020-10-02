@@ -12,3 +12,5 @@ The following scripts are available to import data into zim
 Converting from other formats to ZimWiki can also be performed from a larger number of formats using `pandoc`, for example:
 `pandoc input.tex --from=latex --to=ZimWiki --standalone --output=output.txt`
 
+See https://pandoc.org/ for more formats and documentation.
+
