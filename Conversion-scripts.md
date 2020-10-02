@@ -9,4 +9,6 @@ The following scripts are available to import data into zim
 * [[Softnote Import Script]]
 * [[Notecase Import Script]]
 
+Converting from other formats to ZimWiki can also be performed from a larger number of formats using `pandoc`, for example:
+`pandoc input.tex --from=latex --to=ZimWiki --standalone --output=output.txt`
 
