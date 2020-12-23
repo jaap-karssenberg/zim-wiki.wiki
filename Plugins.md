@@ -15,7 +15,7 @@ Most plugins listed below need to be manually copied to the zim plugins folder. 
 * [[Firefox Plugin]]
 * [[Gnome Shell Search Plugin]]
 * [Google Tasks Plugin](https://github.com/e3rd/zim-plugin-googletasks/)
-* [Inert Image from LaTeX](https://github.com/zim-plugins/insert_latex.git)
+* [Insert Image from LaTeX](https://github.com/zim-plugins/insert_latex.git)
 * [Instant Search Plugin](https://github.com/e3rd/zim-plugin-instantsearch/)
 * [Journal "now" Button Plugin](https://github.com/Osndok/zim-plugin-nowbutton/)
 * [[Mendeley Plugin]]
