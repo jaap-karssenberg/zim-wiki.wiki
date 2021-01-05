@@ -1,3 +1,10 @@
+# zim-import-tomboy
+
+(added 4 Jan 2021 by Mike McLean)
+
+I've written a fairly robust import script to handle the 2000+ notes that I had in Tomboy.
+You can find it here — https://github.com/mikem23/zim-import-tomboy
+
 # Tomboy/Gnote 2 Zim
 
 **by: Bengt J. Olsson, updated: April 2008**
