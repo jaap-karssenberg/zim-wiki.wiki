@@ -20,6 +20,7 @@ $> cat ./Zim.app/Contents/MacOS/Zim
 export LANG=en_CA.UTF-8
 exec /usr/local/bin/zim;
 ```
+Make sure the file is executable by `chmod +x Zim`
 _You might want to modify the local environment._<br/>
 _To do this change the value of LANG (modify: export LANG=en_CA.UTF-8)_
 ```
