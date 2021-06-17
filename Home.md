@@ -60,4 +60,4 @@ _How to [[upload an image|How to upload an image to this wiki]] to this wiki_.
 * [Manual](http://www.zim-wiki.org/manual/Start.html)
 * [Bug tracker](https://github.com/zim-desktop-wiki/zim-desktop-wiki/issues)
 * [Source code](https://github.com/zim-desktop-wiki/zim-desktop-wiki)
-* Channel `#zim-wiki` on [Freenode](http://www.freenode.net/) IRC network (Access from your web browser at https://webchat.freenode.net/?channels=%23zim-wiki).
+* Channel `#zim-wiki` on [Libera.Chat](https://libera.chat/) IRC network (Access from your web browser at https://web.libera.chat/#zim-wiki).
