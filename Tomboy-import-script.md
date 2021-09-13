@@ -5,21 +5,23 @@
 I've written a fairly robust import script to handle the 2000+ notes that I had in Tomboy.
 You can find it here — https://github.com/mikem23/zim-import-tomboy
 
-# Tomboy/Gnote 2 Zim
+# Tomboy/Gnote 2 Zim (tzim)
 
-**by: Bengt J. Olsson, updated: April 2008**
+**by: Bengt J. Olsson, updated: April 2008**  
+**revised by: Osamu Aoki: June 2020**
 
 Python script to convert Tomboy notes to zim. It has been successfully used to import Gnote notes into Zim (they use the same format as Tomboy).
 
-**Website:** http://blafs.com/diverse.html  (dead link as of 2020-06-13)
+**Website:** http://blafs.com/diverse.html  (dead link as of 2020-06-13)  
+**Github:** https://gitub.com/osamuaoki/tzim
 
-UPDATE MARCH 13, 2018 - This script was written with Python2, not the current Python3. If you have both installed on your computer, change the first line from `#!/usr/bin/python ` to `#!/usr/bin/python2 ` to force the script to use python2 and work.  Additionally, when you are typing in the directory that contains your Tomboy notes, it may not work if you end the folder path with `/`.  So, for me, `/home/myusername/folder/anotherfolder/tomboyfolder` works, but `/home/myusername/folder/anotherfolder/tomboyfolder/` does not work.  I did have to do some cleanup because zim's notes format has changed since this tool was written, but it seems like everything was converted well.  Olsson made a great tool!
+2018-03-13: This script was written with Python2, not the current Python3. If you have both installed on your computer, change the first line from `#!/usr/bin/python ` to `#!/usr/bin/python2 ` to force the script to use python2 and work.  Additionally, when you are typing in the directory that contains your Tomboy notes, it may not work if you end the folder path with `/`.  So, for me, `/home/myusername/folder/anotherfolder/tomboyfolder` works, but `/home/myusername/folder/anotherfolder/tomboyfolder/` does not work.  I did have to do some cleanup because zim's notes format has changed since this tool was written, but it seems like everything was converted well.  Olsson made a great tool!
 
 2018-07-28: vrubiolo: successfully imported 51 Gnote notes into Zim (from Gnote 3.24.1 in Fedora 26, Tomboy format v0.3). Script needed a fix when a note has multiple tags (would backtrace otherwise, see below). Import went well overall, only issue is that nested bullets are not supported (import script flattens them out) so you might have to spend quite some time reorganizing your notes bullet points of you use such constructs. Thanks a lot otherwise for the script, I am happy to be in the Zim world now, there is so much more functionality (and stability too)!
 
 2020-06-13: Fixed `/home/myusername/folder/anotherfolder/tomboyfolder/` problem in the following code.  If you are looking for a clean python3 ported code, see https://github.com/osamuaoki/tzim .  It now understands new default paths such as `~/.local/share/gnote` and `~/.local/share/tomboy`.
 
-## The script
+## The original 2008 script (see github for current version)
 
 ```python
 #!/usr/bin/python
