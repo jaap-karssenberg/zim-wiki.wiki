@@ -21,6 +21,8 @@ Python script to convert Tomboy notes to zim. It has been successfully used to i
 
 2020-06-13: Fixed `/home/myusername/folder/anotherfolder/tomboyfolder/` problem in the following code.  If you are looking for a clean python3 ported code, see https://github.com/osamuaoki/tzim .  It now understands new default paths such as `~/.local/share/gnote` and `~/.local/share/tomboy`.
 
+2021-09-13: To download the above code from github, click on tzim.py, click the box in the header that says 'Raw', then right-click your mouse on the code and choose 'save as' or 'save page as' .  Download or move the file to the folder where you want your Zim notes to be.  To run in linux, right-click the file, choose 'properties' and then 'permissions' and mark the box to allow executing the file as a program.  Then double-click the file and it should open a terminal and run.  The default is import from gnote, so for import from tomboy type `/home/myusername/.local/share/tomboy/` at the first prompt and enter past the next 2.  If you get any errors regarding missing python modules, install the missing module and try again.  Spaces in note names are handled well, but if you have any spaces in your top-level notebook names in tomboy, you will have to remove them before running or your Zim notes will be just a title and no content. 
+
 ## The original 2008 script (see github for current version)
 
 ```python
