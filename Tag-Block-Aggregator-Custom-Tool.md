@@ -1,5 +1,3 @@
-# tag-block-aggregator.{sh,awk}
-
 Aggregates content based on tag and content block, as described in [Zim Wiki issue 1590](https://github.com/zim-desktop-wiki/zim-desktop-wiki/issues/1590) with the addition of a space between "tag:" and the tags. See Examples below to see what that looks like.
 
 ## Source code
