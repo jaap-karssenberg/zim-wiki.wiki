@@ -33,3 +33,9 @@ The default html export template, but with different checkbox icons
 A fork of the Ecodiv-mobile HTML export template adding a dynamically generated table of contents from headers in the document and a few other styling improvements for Zim 0.67.
 - [Source](https://github.com/lrq3000/ZIM-templates)
 - [Demo](https://lrq3000.github.io/non24article/SleepNon24.html)
+
+### HGE-bootstrap responsive Zim Wiki template
+HTML export template with Bootstrap responsive design, dynamic table of contents via jQuery + Tocbot, and advanced code highlight thanks to highlightjs.
+- [Source](https://github.com/hgaibor/Zim-templates)
+  - Single page template
+  - Multi page template
