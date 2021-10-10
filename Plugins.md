@@ -23,7 +23,7 @@ Most plugins listed below need to be manually copied to the zim plugins folder. 
 * [[Mendeley Plugin]]
 * [Recent Pages Plugin](https://github.com/rockiger/recentpages)
 * [Scroll to Line Plugin](https://github.com/Pl-M/zim-scrolltoline-plugin)
-* [[Task Comment Plugin|Task-comment-Plugin]]
+* [[Task Comment Plugin|Task-comment-Plugin]] - This plugin is now integrated into the Task list plugin
 * [[Tasklist Plugin with Tag Autocompletion|Tasklist Plugin with tag autocompletion]]
 * [[Theme Manager (Windows)|Theme-manager-(Windows-Version-of-Zim)]]
 * [[TreeMap Plugin (converted-Text2mindmap-custom-tool)]]
