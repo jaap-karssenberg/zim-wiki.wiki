@@ -22,7 +22,7 @@ Most plugins listed below need to be manually copied to the zim plugins folder. 
 * [Journal "now" Button Plugin](https://github.com/Osndok/zim-plugin-nowbutton/)
 * [[Mendeley Plugin]]
 * [Recent Pages Plugin](https://github.com/rockiger/recentpages)
-* [Scroll to Line Plugin](https://github.com/Pl-M/zim-scrolltoline-plugin)
+* [Scroll to Line Plugin](https://github.com/Pl-M/zim-scrolltoline-plugin) - This plugin doesn't support Zim 0.66 or above.
 * [[Task Comment Plugin|Task-comment-Plugin]] - This plugin is now integrated into the Task list plugin
 * [[Tasklist Plugin with Tag Autocompletion|Tasklist Plugin with tag autocompletion]]
 * [[Theme Manager (Windows)|Theme-manager-(Windows-Version-of-Zim)]]
