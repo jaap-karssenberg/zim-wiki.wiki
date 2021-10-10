@@ -12,7 +12,7 @@ Most plugins listed below need to be manually copied to the zim plugins folder. 
 * [Copy Rich Plugin](https://github.com/e3rd/zim-plugin-copy-rich)
 * [CLI "append" Plugin](https://github.com/Osndok/zim-plugin-append)
 * [[Crypt Selection Plugin]]
-* [[Due Date Plugin]]
+* [[Due Date Plugin]] - This plugin is now integrated into the Task list plugin
 * [[Firefox Plugin]]
 * [[Gnome Shell Search Plugin]]
 * [Google Tasks Plugin](https://github.com/e3rd/zim-plugin-googletasks/)
