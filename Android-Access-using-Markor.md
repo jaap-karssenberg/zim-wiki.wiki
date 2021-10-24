@@ -52,5 +52,4 @@ Instead of Syncthing you can also use non-free hosted services such as Dropbox o
 
 ## Screenshots
 
-https://1drv.ms/u/s!AptAlaueilCWhSfHxlciCw_e1ZrY?e=v1U8a2
-
+[Markor Screenshots on Brendan Kidwell's OneDrive](https://onedrive.live.com/?authkey=%21AMfGVyILD97Vmtg&id=96508A9EAB95409B%21680&cid=96508A9EAB95409B)
