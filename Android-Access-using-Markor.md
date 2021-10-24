@@ -16,7 +16,7 @@ In Markor, documents can be edited in "Edit" mode which shows the unformatted so
 * Bulleted and numbered lists
 * Inline images
 * Search in this document
-* Table of Contents of notebook pages -- sorta works. Markor doesn't track notebooks, but you can browse files and folders, and open text files in its document editor.
+* Table of Contents listing pages in a notebook -- sorta works. Markor doesn't track notebooks, but you can browse files and folders, and open text files in its document editor.
 
 **What doesn't work with Zim notebooks in Markor:**
 * Hyperlinks to other notebook pages — executing a link opens a blank document view with a back button.
