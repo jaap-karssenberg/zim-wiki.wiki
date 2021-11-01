@@ -53,7 +53,7 @@ _How to [[upload an image|How to upload an image to this wiki]] to this wiki_.
 ### Discussions
 * [[Use R Markdown formatting]]
 * [[Android application]]
-  * [[Android-Access-using-Markor]]
+  * [[Android Access using Markor]]
 * [[Similar projects]]
 
 ## Other resources
