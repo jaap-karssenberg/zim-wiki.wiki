@@ -21,6 +21,7 @@ Most plugins listed below need to be manually copied to the zim plugins folder. 
 * [Instant Search Plugin](https://github.com/e3rd/zim-plugin-instantsearch/)
 * [Journal "now" Button Plugin](https://github.com/Osndok/zim-plugin-nowbutton/)
 * [[Mendeley Plugin]]
+* [pastefromhtml](https://github.com/cetinkaya/pastefromhtml) _Lets you paste lists, links, text, and images from html clipboard data._
 * [Recent Pages Plugin](https://github.com/rockiger/recentpages)
 * [Scroll to Line Plugin](https://github.com/Pl-M/zim-scrolltoline-plugin) - This plugin doesn't support Zim 0.66 or above.
 * [[Task Comment Plugin|Task-comment-Plugin]] - This plugin is now integrated into the Task list plugin
