@@ -1,3 +1,6 @@
+> Instead of this custom tool, you can install the **[pastefromhtml](https://github.com/cetinkaya/pastefromhtml)** plugin which doesn't depend on Pandoc and is able to paste images!  
+> https://github.com/cetinkaya/pastefromhtml
+
 Zim doesn't support pasting formatted text from other applications at the moment.
 
 As a workaround, we can use [Pandoc](https://pandoc.org/) to convert the clipboard content to Zim's wiki syntax and insert it in the active note with a Custom Tool, which can be bound to a Key Binding like <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>V</kbd>
