@@ -26,6 +26,7 @@ Most plugins listed below need to be manually copied to the zim plugins folder. 
 * [Scroll to Line Plugin](https://github.com/Pl-M/zim-scrolltoline-plugin) - This plugin doesn't support Zim 0.66 or above.
 * [[Task Comment Plugin|Task-comment-Plugin]] - This plugin is now integrated into the Task list plugin
 * [[Tasklist Plugin with Tag Autocompletion|Tasklist Plugin with tag autocompletion]]
+* [Text Replacer](https://github.com/introt/zim-plugin-text-replacer) - "Custom autocorrect", replaces text while typing
 * [[Theme Manager (Windows)|Theme-manager-(Windows-Version-of-Zim)]]
 * [[TreeMap Plugin (converted-Text2mindmap-custom-tool)]]
 * [[UML Diagrams Plugin]]
