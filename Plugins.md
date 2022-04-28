@@ -19,7 +19,7 @@ Most plugins listed below need to be manually copied to the zim plugins folder. 
 * [Insert Image from LaTeX](https://github.com/zim-plugins/insert_latex.git)
 * [Insert Image from Mermaid](https://github.com/zim-plugins/insert_mermaid.git)
 * [Instant Search Plugin](https://github.com/e3rd/zim-plugin-instantsearch/)
-* [Journal "now" Button Plugin](https://github.com/Osndok/zim-plugin-nowbutton/)
+* [Journal "now" Button Plugin](https://github.com/Osndok/zim-plugin-nowbutton/) - doesn't support Zim 0.70 or above, but you might want to try the forks
 * [[Mendeley Plugin]]
 * [pastefromhtml](https://github.com/cetinkaya/pastefromhtml) _Lets you paste lists, links, text, and images from html clipboard data._
 * [Recent Pages Plugin](https://github.com/rockiger/recentpages)
