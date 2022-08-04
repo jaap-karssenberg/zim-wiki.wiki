@@ -273,9 +273,11 @@ file "moin2zim.py":
 #!/usr/bin/env python3
 
 """
-Based on the script on the script by Joerg Desch on the https://github.com/jaap-karssenberg/zim-wiki/wiki/Moinmoin-import-script page.
-This version is updated it to work in Python 3, has some of its comments edited, and has the added code for one missing Umlaut
-conversion near the bottom of the script.
+Based on the moin2zim.py script by Joerg Desch page.
+New in this version:
+  * updated to work in Python 3
+  * edited some comments
+  * added the code for the missing Umlaut
 """
 ########################################################################
 # moin2zim.py  --  Joerg Desch <joerg DOT desch AT googlemail DOT com>
