@@ -273,7 +273,7 @@ file "moin2zim.py":
 #!/usr/bin/env python3
 
 """
-Based on the moin2zim.py script by Joerg Desch page.
+Based on the moin2zim.py script by Joerg Desch.
 New in this version:
   * updated to work in Python 3
   * edited some comments
