@@ -23,17 +23,17 @@ As a workaround, we can use [Pandoc](https://pandoc.org/) to convert the clipboa
         </tr>
         <tr>
           <td>Description:</td>
-          <td><i>Gets the clipboard contents as HTML and converts it to Zim's syntax with Pandoc<br>before inserting it in the note</i></td>
+          <td><i>Gets the clipboard contents as HTML and converts it to Zim's syntax with Pandoc before inserting it in the note</i></td>
         </tr>
         <tr>
           <td><strong>Command:</strong></td>
           <td>
-            <p><strong>On Windows:</strong><br>
-            <code>powershell C:\<b>[...]</b>\html-to-zim.ps1</code>
-            <br>
-            See the <a href="#windows-setup">script</a> below
-            </p><strong>On Linux:</strong><br>
-            <code>sh -c "xclip -selection CLIPBOARD -t text/html -o | pandoc -f html -t zim"</code>
+            <p>🐧 <strong>On Linux:</strong><br>
+              <code>sh -c "xclip -selection CLIPBOARD -t text/html -o | pandoc -f html -t zim"</code>
+            </p>
+            <p>🪟 <strong>On Windows:</strong><br>
+              <code>powershell -c '$ofs = "`n"; (((gcb -t h) -join "`n") -split "<!--StartFragment-->|<!--EndFragment-->")[1] | pandoc -f html -t zimwiki'</code>
+            </p>
           </td>
         </tr>
       </table>
@@ -55,7 +55,7 @@ As a workaround, we can use [Pandoc](https://pandoc.org/) to convert the clipboa
   </tr>
 </table>
 
-### Linux setup
+### 🐧 Linux setup
 Just install the `pandoc` package with your distro's package manager. Make sure the `xclip` command is available on your system as well.
 ```sh
 # Debian, Ubuntu, etc.
@@ -65,11 +65,24 @@ $ sudo apt install pandoc xclip
 $ sudo pacman -S pandoc xclip
 ```
 
-### Windows setup
-Install Pandoc by following the instructions on the website:
+### 🪟 Windows setup
+Pandoc is available in [winget](https://github.com/microsoft/winget-pkgs), [Scoop](https://scoop.sh/) and [Chocolatey](https://chocolatey.org/):
+```powershell
+# winget
+> winget install pandoc
+
+# Scoop
+> scoop install pandoc
+
+# Chocolatey
+> choco install pandoc
+```
+
+Otherwise, you can install Pandoc by following the instructions on the website:
 https://pandoc.org/installing.html
 
-Then, somewhere on your PC, create a file `html-to-zim.ps1` with this code in it:
+<details><summary><i>Older instructions with a <code>html-to-zim.ps1</code> script</i></summary>
+Then, somewhere on your PC, create a file <code>html-to-zim.ps1</code> with this code in it:
 
 ```powershell
 $ofs = "`n"
@@ -87,7 +100,8 @@ Set-ExecutionPolicy RemoteSigned -Scope CurrentUser
 
 After having Pandoc installed and PowerShell configured to allow running arbitrary scripts, this Custom Tool's command should now be able to run.
 
-It's probably possible to reduce this script to a one-liner. That would simplify the setup on Windows.
+~~It's probably possible to reduce this script to a one-liner. That would simplify the setup on Windows.~~ (DONE)
+</details>
 
 ## Assign a Key Binding to this Custom Tool (<kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>V</kbd>)
 
