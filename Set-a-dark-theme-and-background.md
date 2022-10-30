@@ -1,14 +1,34 @@
 *********************************************************
+
 See the [Theme manager Plugin](https://github.com/jaap-karssenberg/zim-wiki/wiki/Theme-manager-(Windows-Version-of-Zim)) which helps you do this via a nice gui.
+
+_Does not work for new Versions (e.g. 0.75.1). See instructions below_
 
 ********************************************************
 
-The background colour of the main text window is set by the GTK theme, for a dark background something like Nodoka-Midnight works nicely. If you are on linux hopefully you already know how to do this.
+The background colour of the main text window is set by the GTK theme.
 
 ## Instructions for Windows Portable edition
 Everything is easiest with windows Portable edition because all the files are contained in the Zim folder.
 
-First download a suitable dark background (or whatever colour you want) theme. Any GTK 2.x theme should work, I used [this theme](http://gnome-look.org/content/show.php/Nodoka-Midnight?content=66358). That is a good webiste for getting themes. 
+You need to know wich gtk version your Zim is using. Newer Versions (e.g. 0.75.1) use GTK3.
+
+### For GTK3
+1. First download a gtk3.0 [theme](https://www.gnome-look.org/browse?cat=135&ord=rating). I will use _Orchis-Pink-Dark_ as an example here.
+2. Put extracted theme folder into ``...\App\ZimDesktopWiki\share\themes``.
+3. Create the file and directories ``...\App\ZimDesktopWiki\etc\gtk-3.0\settings.ini``.
+4. Insert following text in the settings.ini:
+
+```
+[Settings]
+gtk-theme-name = Orchis-Pink-Dark
+```
+If you have chosen an other theme, replace _Orchis-Pink-Dark_ with the name of the extracted folder.
+
+5. Restart Zim
+
+### For GTK2 (Older Zim Versions)
+First download a suitable dark background (or whatever colour you want) theme. Any GTK 2.x theme should work, I used [Nodoka-Midnight](http://gnome-look.org/content/show.php/Nodoka-Midnight?content=66358). That is a good webiste for getting themes. 
 
 Put extract the theme folder into ``...\App\ZimDesktopWiki\share\themes``.
 
