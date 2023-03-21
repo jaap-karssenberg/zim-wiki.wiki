@@ -14,7 +14,7 @@ Everything is easiest with windows Portable edition because all the files are co
 You need to know wich gtk version your Zim is using. Newer Versions (e.g. 0.75.1) use GTK3.
 
 ### For GTK3
-1. First download a gtk3.0 [theme](https://www.gnome-look.org/browse?cat=135&ord=rating). I will use _Orchis-Pink-Dark_ as an example here.
+1. First download a gtk3.0 [theme](https://www.gnome-look.org/browse?cat=135&ord=rating). I will use _Orchis-Pink-Dark_ as an example here (available within the _Orchis gtk theme_).
 2. Put extracted theme folder into ``...\App\ZimDesktopWiki\share\themes``.
 3. Create the file and directories ``...\App\ZimDesktopWiki\etc\gtk-3.0\settings.ini``.
 4. Insert following text in the settings.ini:
