@@ -23,7 +23,7 @@ You need to know wich gtk version your Zim is using. Newer Versions (e.g. 0.75.1
 [Settings]
 gtk-theme-name = Orchis-Pink-Dark
 ```
-If you have chosen an other theme, replace _Orchis-Pink-Dark_ with the name of the extracted folder.
+If you have chosen another theme, replace _Orchis-Pink-Dark_ with the name of the extracted folder.
 
 5. Restart Zim
 
