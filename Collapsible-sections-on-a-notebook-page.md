@@ -1,0 +1,1 @@
+Sometimes it is necessary to have lengthy description on a page that you don't want to see all the time. It would be nice to be able to collapse a section (e.g., with a minus icon) which then changes to a plus icon when the section is collapsed. Clicking on the plus icon then expands the section.
