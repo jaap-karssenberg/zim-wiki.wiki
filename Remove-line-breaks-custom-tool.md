@@ -1,5 +1,64 @@
 A Great Example To Show The Usage Of The "Custom Tools"
 
+There are three different tools listed. The first two were tested on Windows portable install. 
+The first one is used for highlighting text and the custom tool modifies that text to remove line breaks and adding a space (commonly for pdf). The second does the same thing but modifies whatever is in your clipboard and pastes it (to save time). The third modifies the entire document. 
+
+For more information on the first two, see this thread: https://github.com/zim-desktop-wiki/zim-desktop-wiki/discussions/2389#discussioncomment-6242995
+
+_To help improve the first two, you can figure out how to apply them with the interpreter already in the portable Zim install. Or even better, create a plugin so that you can just press Ctrl+Shift+V to paste in the modified contents. _
+
+---
+There are two options. The first is to change highlighted text to remove line breaks. The second is to paste whatever is in your clipboard modified to remove the line breaks.
+
+=== HIGHLIGHT REMOVE LINE BREAKS ===
+
+1. Download the newest Python 3 if you don't have it already: https://www.python.org/downloads/
+2. Open a text document and paste the following code:
+```
+import sys
+
+args = ' '.join(sys.argv[1:]).replace('\n',' ')
+
+formatted = args.replace('  ','\n') 
+
+print(formatted)
+```
+3. Save it as removelinebreaks.py anywhere in your ZIM folder. I chose Zim\share\zim\custom tools (I created the custom tools folder)
+4. Open Zim Wiki and go to Tools > Custom Tools. A pop up will appear where you will click the "+" button.
+5. Input the following: Name: Remove Line Breaks Description: Removes line breaks on highlight Command: "C:\Program Files\Python311\python.exe" "C:\Users\USERNAME\Documents\PORTABLE apps\Zim\share\zim\custom tools\removelinebreaks.py" %T Icon: leave or click it to change to whatever you want Command line does not modify data: unchecked Output should replace current selection: checked Show in toolbar: checked (optional)
+
+(Under command, the first part is wherever your python.exe was installed onto in step one. The second is wherever you saved your .py python script.
+
+![image](https://github.com/jaap-karssenberg/zim-wiki/assets/83853289/76bdc58f-403b-4690-8791-cf71ea3417de)
+
+
+6. Finished. Now highlight text, and click the custom tool button (or go to Tools > Remove Line Breaks).
+
+=== PASTE REMOVE LINE BREAKS ===
+
+1. Exactly the same as above, but also install Pyperclip module for Python: https://pypi.org/project/pyperclip/ For windows: open CMD in administrator mode, and type: pip install pyperclip3.
+2. Open a text document and paste the following code:
+```
+import sys
+import pyperclip
+
+args = pyperclip.paste().splitlines()
+args = ' '.join(args) 
+
+formatted = args.replace('  ','\n')
+
+print(formatted)
+```
+3. Save it as pasteremoveline.py anywhere in your ZIM folder. I chose Zim\share\zim\custom tools (I created the custom tools folder)
+
+Everything else is the same as the highlight remove line breaks, but using this python script instead of the other.
+
+4. Now when something is in your clipboard (you copied from a pdf or elsewhere), click the custom tool button (or Tools > Paste Line Break). 
+
+
+---
+
+
 _Created by nomnex_
 
 Case: How to remove the manual line breaks of simple text emails (e.g. Newsgroups, private msg., etc.) you past in Zim.
