@@ -5,7 +5,7 @@ The first one is used for highlighting text and the custom tool modifies that te
 
 For more information on the first two, see this thread: https://github.com/zim-desktop-wiki/zim-desktop-wiki/discussions/2389#discussioncomment-6242995
 
-_To help improve the first two, you can figure out how to apply them with the interpreter already in the portable Zim install. Or even better, create a plugin so that you can just press Ctrl+Shift+V to paste in the modified contents. _
+_To help improve the first one, you can figure out how to apply them with the Python interpreter already in the portable Zim install so installing Python is not necessary. Or even better, create a plugin for the second one so that you can just press Ctrl+Shift+V to paste in the modified contents._ 
 
 ---
 There are two options. The first is to change highlighted text to remove line breaks. The second is to paste whatever is in your clipboard modified to remove the line breaks.
