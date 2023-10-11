@@ -3,11 +3,11 @@
 **_Always keep a backup of the original data and check the conversion went OK when using one of these scripts_**
 
 * [[Microsoft OneNote Import Script]]
-* [[Tomboy Import Script]] (This works for Gnote Import)
-* [[Newton Import Script]]
 * [[MoinMoin Import Script]]
-* [[Softnote Import Script]]
+* [[Newton Import Script]]
 * [[Notecase Import Script]]
+* [[Softnote Import Script]]
+* [[Tomboy Import Script]] (This works for Gnote Import)
 
 Converting from other formats to ZimWiki can also be performed from a larger number of formats using `pandoc`, for example:
 `pandoc input.tex --from=latex --to=ZimWiki --standalone --output=output.txt`
