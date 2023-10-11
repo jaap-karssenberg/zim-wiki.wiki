@@ -1,4 +1,4 @@
-# These first scripts import data from other formats into Zim.
+# Import data from other formats into Zim
 
 **_Always keep a backup of the original data and check the conversion went OK when using one of these scripts_**
 
@@ -14,6 +14,7 @@ Converting from other formats to ZimWiki can also be performed from a larger num
 
 See https://pandoc.org/ for more formats and documentation.
 
-# The following scripts convert ZimWiki to other formats.
+# Convert ZimWiki to other formats
+
 * ZimWiki to VimWiki. This includes full functionality of zim tasks to taskwarrior, and vimwiki taskwarrior: 
 [zim2vim](https://github.com/BehindTheBrain/wiki-template/blob/master/vimwiki/zim2vim.py)
