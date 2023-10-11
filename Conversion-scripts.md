@@ -6,6 +6,7 @@
 * [[MoinMoin Import Script]]
 * [[Newton Import Script]]
 * [[Notecase Import Script]]
+* [Simplenote Import Script](https://github.com/bruvellu/simplenote-to-zim)
 * [[Softnote Import Script]]
 * [[Tomboy Import Script]] (This works for Gnote Import)
 
