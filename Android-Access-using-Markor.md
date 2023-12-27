@@ -1,8 +1,8 @@
-As of October 2021, there is no full-featured editor for Zim Desktop Wiki notebooks on the Android operating system.
+As of December 2023, there is no full-featured editor for Zim Desktop Wiki notebooks on the Android operating system.
 
 _Note: All applications listed on this page are free software available on the [F-Droid](https://f-droid.org/) app store and possibly Google Play and the Amazon app store as well._
 
-[Markor](https://gsantner.net/project/markor.html) is an Android note document editor supporting the following file formats:
+[Markor](https://github.com/gsantner/markor#readme) is an Android note document editor supporting the following file formats:
 * [Markdown](https://en.wikipedia.org/wiki/Markdown)
 * [todo.txt](http://todotxt.org/) (one-record-per-line Todo item database)
 * Zim Desktop Wiki
@@ -16,11 +16,11 @@ In Markor, documents can be edited in "Edit" mode which shows the unformatted so
 * Bulleted and numbered lists
 * Inline images
 * Search in this document
+* Search entire notebook — Markor doesn't track "notebooks" per se; you can browse filesystem folders, and since [Markor v2.7](https://github.com/gsantner/markor/blob/master/NEWS.md#markor-v27---search-in-content-backup--restore-settings) (June 2021) you can search a folder for filenames or text content in files recursively. Even regex search is supported.
 * Table of Contents listing pages in a notebook -- sorta works. Markor doesn't track notebooks, but you can browse files and folders, and open text files in its document editor.
 
 **What doesn't work with Zim notebooks in Markor:**
 * Hyperlinks to other notebook pages — executing a link opens a blank document view with a back button.
-* Search entire notebook — this command doesn't exist. Markor doesn't track "notebooks" per se; you can browse filesystem folders, but you cannot search a folder for filenames or text content in files.
 
 Not yet tested by an author on this wiki:
 * Non-image attachments
