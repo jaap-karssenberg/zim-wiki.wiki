@@ -11,7 +11,8 @@
 * [[Tomboy Import Script]] (This works for Gnote Import)
 
 Converting from other formats to ZimWiki can also be performed from a larger number of formats using `pandoc`, for example:
-`pandoc input.tex --from=latex --to=ZimWiki --standalone --output=output.txt`
+* From Latex: `pandoc input.tex --from=latex --to=ZimWiki --standalone --output=output.txt`
+* From Markdown: `pandoc -f markdown -t zimwiki -o output.txt -s input.md`
 
 See https://pandoc.org/ for more formats and documentation.
 
