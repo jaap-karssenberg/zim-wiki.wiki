@@ -15,9 +15,9 @@ The Zim root directory is referred to as c:\zim below, but will differ depending
         * confirm &tc. -> Next
 3. Install pyenchant: Open CMD - go to your Python3.11\scripts folder and run: `pip install pyenchant`. This provides the dictionary files.
 
-4. Copy specific (or all) dictionary files to your Zim install folder. For any single language, both an `aff` and `dic` file are required:
+4. Copy specific (or all) dictionary files to your Zim install folder. For any single language, both an .aff and .dic file are required:
     * From: \Python311\Lib\site-packages\enchant\data\mingw64\share\enchant\hunspell
-    * To: the `share\enchant\myspell` folder of your Zim install e.g. c:\zim\share\enchant\myspell. It is likely you will need to create the `enchant\myspell` folders.
+    * To: the share\enchant\myspell folder of your Zim install e.g. c:\zim\share\enchant\myspell. It is likely you will need to create the enchant\myspell folders.
 
 5. Copy the requisite files for Spellcheck support to your Zim install folder: libenchant-1.dll, libgtkspell3-3-0.dll, libstdc++.dll
     * From: \Python311\Lib\site-packages\gnome
