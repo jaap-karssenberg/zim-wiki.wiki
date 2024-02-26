@@ -18,7 +18,7 @@ _How to [[upload an image|How to upload an image to this wiki]] to this wiki_.
 
 ### How to
 * [[How to install the Zim Desktop Wiki from source and it's plugins in Windows with Python 2]]
-* [[How to Build Zim Desktop Wiki on Windows|https://github.com/jaap-karssenberg/zim-desktop-wiki/blob/master/windows/README-BUILD-win32.txt]]
+* [[How to Build Zim Desktop Wiki on Windows|https://github.com/zim-desktop-wiki/zim-desktop-wiki/blob/release/windows/README.md]]
 * [[Install Zim under Cygwin]]
 * [[Install latest zim version from PPA on Ubuntu|Ubuntu PPA]]
 * [[Workaround to start ZIM on OS X Sierra|Sierra Workaround]]
