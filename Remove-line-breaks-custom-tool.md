@@ -10,7 +10,7 @@ _To help improve the first one, you can figure out how to apply them with the Py
 ---
 There are two options. The first is to change highlighted text to remove line breaks. The second is to paste whatever is in your clipboard modified to remove the line breaks.
 
-=== HIGHLIGHT REMOVE LINE BREAKS ===
+## HIGHLIGHT REMOVE LINE BREAKS
 
 1. Download the newest Python 3 if you don't have it already: https://www.python.org/downloads/
 2. Open a text document and paste the following code:
@@ -34,7 +34,7 @@ print(formatted)
 
 6. Finished. Now highlight text, and click the custom tool button (or go to Tools > Remove Line Breaks).
 
-=== PASTE REMOVE LINE BREAKS ===
+## PASTE REMOVE LINE BREAKS
 
 1. Exactly the same as above, but also install Pyperclip module for Python: https://pypi.org/project/pyperclip/ For windows: open CMD in administrator mode, and type: pip install pyperclip3.
 2. Open a text document and paste the following code:
@@ -54,6 +54,17 @@ print(formatted)
 Everything else is the same as the highlight remove line breaks, but using this python script instead of the other.
 
 4. Now when something is in your clipboard (you copied from a pdf or elsewhere), click the custom tool button (or Tools > Paste Line Break). 
+
+## Assign a Key Binding to this Custom Tool (<kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>V</kbd>)
+
+  1. Open the Preferences window (<b>Edit</b> &rarr; <b>Preferences</b> on the menu bar)
+  2. Go to the **Key bindings** tab
+  3. There is an action for the Custom Tool you just created.
+     It's probably the 2nd or 3rd one in the list and the name might look like  
+     `<Actions>/custom_tools/paste removed lines-usercreated`
+  4. Double click the **Key Binding** cell (it probably says "Disabled")
+  5. Press <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>V</kbd>
+  6. Click OK
 
 
 ---
