@@ -32,6 +32,7 @@ Most plugins listed below need to be manually copied to the zim plugins folder. 
 * [[TreeMap Plugin (converted-Text2mindmap-custom-tool)]]
 * [[UML Diagrams Plugin]]
 * [[Zotero Plugin]]
+* [Textview Preferences](https://omacronides.com/projets/zim-plugin-textview-prefs/) - Adds padding in normal window, just like distraction free does for full screen. 
 
 ### Tags
 * [[Convert2tags2mail Plugin|Convert2tags2mail-plugin]]
