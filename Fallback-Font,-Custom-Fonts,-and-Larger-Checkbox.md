@@ -1,20 +1,32 @@
 From: https://bugs.launchpad.net/zim/+bug/1327630
 
 
-I'd like to share solutions to two separate issues I ran into. Hopefully if I post it here it can be googled and will save someone some time in the future. This is for with Zim 0.60 on Windows 8 (64-bit) but can probably be adapted for other environments.
-
-Issue #1: Fallback font, or using multiple fonts in editor
+## Fallback font, or using multiple fonts in editor
 
 Problem: The files I work with are generally in the Latin alphabet, but occasionally also use some Chinese characters. Generally, Latin fonts don't have Chinese glyphs, and while Chinese fonts usually can show Latin letters as well, these are almost always too ugly. Thus, what I want is to use a nice font as a first choice for the Latin characters but if a glyph is not there, I want to make the editor fall back to another font so that I can still see what's written there. This isn't really documented anywhere directly but actually quite easy to achieve.
 
-Solution: Edit the file %APPDATA%\zim\config\zim\style.conf replacing "font=" with the following line:
+Solution: Edit the file %APPDATA%\zim\config\zim\style.conf (or Zim's program file path if using portable Zim) replacing "font=" with the following line:
 
 [TextView]
 font=Caecilia,Arial Unicode MS 16
 
 Where "Caecilia" is a nice font with a limited glyph set (first choice), "Arial Unicode MS" is an ugly font that has nearly all Unicode glyphs (fallback), and "16" is the font size.
 
-Issue #2: Increasing checkbox size without editing the source
+---
+
+## Adding a new custom font
+
+Problem: You want a font not already in the custom font options.
+
+Solution: Add your custom .tff font to FILEPATH\zim\config\zim
+
+Edit the file FILEPATH\zim\config\zim\style.conf replacing "font=" with the name of the .tff. (e.g. If it is cool.tff, it becomes font=cool)
+
+Restart Zim for it to take effect. 
+
+---
+
+## Increasing checkbox size without editing the source
 
 Problem: This probably only affects you if you meddle with the display size in the Control Panel. I'm on 1920x1080 with a 13.3" screen, so I need to make everything larger: I've upped it to 150% and in such setting the checkbox icon is ridiculously small. This was discussed before on the mailing list at https://lists.launchpad.net/zim-wiki/msg02188.html and the workaround mentioned involves editing the source by hand and recompiling. Actually, you don't need to do that.
 
