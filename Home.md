@@ -37,7 +37,7 @@ _How to [[upload an image|How to upload an image to this wiki]] to this wiki_.
 * [[Launch .txt File In Windows Using Zim or WordPad]]
 * [Define custom keybindings/shortcuts](https://github.com/jaap-karssenberg/zim-wiki/wiki/Defining-custom-keybindings)
 * [[Fix Fuzzy or Blurry Text in Windows]]
-* [[Fallback Font and Larger Checkbox]]
+* [Fallback Font, Custom Font, and Larger Checkbox](https://github.com/jaap-karssenberg/zim-wiki/wiki/Fallback-Font,-Custom-Fonts,-and-Larger-Checkbox)
 * [[Create Hyperlinks to Outlook Messages in Zim]]
 
 ### Use zim to
