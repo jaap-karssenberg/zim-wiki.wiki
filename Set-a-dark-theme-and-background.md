@@ -40,9 +40,9 @@ Now open Zim and it will be fully themed, almost; you might want to change some 
 
 Same as above, but now the gtkrc is in your home folder, not in the zim portable folder.
 
-If installed to C:\Program Files (x86)\Zim Desktop Wiki, you may have to adjust permissions because Windows tries to protect things under the Program Files directories.
+If installed to ``C:\Program Files (x86)\Zim Desktop Wiki``, you may have to adjust permissions because Windows tries to protect things under the Program Files directories.
 
-* Extract the theme to C:\Program Files (x86)\Zim Desktop Wiki\share\themes (Give administrative permission) The directory listing should now look like:
+* Extract the theme to ``C:\Program Files (x86)\Zim Desktop Wiki\share\themes`` (Give administrative permission) The directory listing should now look like:
 
   Default
   Emacs
@@ -50,6 +50,19 @@ If installed to C:\Program Files (x86)\Zim Desktop Wiki, you may have to adjust 
   Nodoka-Midnight
   Raleigh
 
+### For GTK3
+1. Create the file and directories ``C:\Program Files (x86)\ZimDesktopWiki\etc\gtk-3.0\settings.ini``.
+2. Give yourself permission to edit the `settings.ini` file.
+3. Insert following text in the settings.ini:
+```
+[Settings]
+gtk-theme-name = Orchis-Pink-Dark
+```
+If you have chosen another theme, replace _Orchis-Pink-Dark_ with the name of the extracted folder.
+
+4. Restart Zim
+
+### For GTK2 (Older Zim Versions)
 * Give yourself permission to edit the gtkrc file:
   * Right-click ``C:\Program Files (x86)\Zim Desktop Wiki\etc\gtk-2.0\gtkrc`` and select Properties
   * Uncheck 'Read-only' if it is checked
@@ -60,6 +73,8 @@ If installed to C:\Program Files (x86)\Zim Desktop Wiki, you may have to adjust 
 ``gtk-theme-name = "Nodoka-Midnight"``
 
 * Save gtkrc and restart Zim
+
+
 
 ## Instructions for Windows (installed from source)
  * If zim is run from the source code, these files may need to reside in a different location, due to the dependence on the local installation of the PyGTK runtime. On my system, these locations were: 
