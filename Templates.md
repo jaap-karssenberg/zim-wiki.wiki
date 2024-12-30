@@ -39,3 +39,9 @@ HTML export template with Bootstrap responsive design, dynamic table of contents
 - [Source](https://github.com/hgaibor/Zim-templates)
   - Single page template
   - Multi page template
+
+### Skeleton
+
+A lightweight and clean responsive template based on [Skeleton](https://github.com/dhg/Skeleton).
+
+- [Source](https://github.com/bruvellu/zim-skeleton-template)
