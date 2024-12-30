@@ -10,11 +10,12 @@ _How to [[upload an image|How to upload an image to this wiki]] to this wiki_.
 
 ## Content
 
-### Third party add-ons and tools
+### Third-party add-ons and tools
 * [[Plugins|Plugins]]
 * [[Custom Tools]]
 * [[Conversion Scripts]]
 * [[Templates|Templates]]
+* [[Styles|Styles]]
 
 ### How to
 * [[How to install the Zim Desktop Wiki from source and it's plugins in Windows with Python 2]]
