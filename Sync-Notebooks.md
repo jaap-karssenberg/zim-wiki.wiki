@@ -10,6 +10,7 @@ There are programs and services which copy your data from your computer to the w
 
 ### Which software
 
+* [Mega](https://mega.io/storage)
 * [Dropbox](http://www.dropbox.com)
 * Google Drive
 * [SyncThing](http://syncthing.net/)
