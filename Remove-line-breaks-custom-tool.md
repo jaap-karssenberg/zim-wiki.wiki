@@ -27,7 +27,7 @@ print(formatted)
 4. Open Zim Wiki and go to Tools > Custom Tools. A pop up will appear where you will click the "+" button.
 5. Input the following: Name: Remove Line Breaks Description: Removes line breaks on highlight Command: "C:\Program Files\Python311\python.exe" "C:\Users\USERNAME\Documents\PORTABLE apps\Zim\share\zim\custom tools\removelinebreaks.py" %T Icon: leave or click it to change to whatever you want Command line does not modify data: unchecked Output should replace current selection: checked Show in toolbar: checked (optional)
 
-(Under command, the first part is wherever your python.exe was installed onto in step one. The second is wherever you saved your .py python script.
+(Under command, the first part is wherever your python.exe was installed onto in step one. The second is wherever you saved your .py python script. So for example, if you create a virtual environment in your portable Zim folder to put Pyperclip later, it would look something like: C:\Users\USERNAME\PortableApps\Zim\venv\Scripts
 
 ![image](https://github.com/jaap-karssenberg/zim-wiki/assets/83853289/76bdc58f-403b-4690-8791-cf71ea3417de)
 
