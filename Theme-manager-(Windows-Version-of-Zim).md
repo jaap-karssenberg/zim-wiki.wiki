@@ -1,3 +1,11 @@
+### Notice
+
+This does not work for newer versions of Zim. For newer versions see: [set a dark theme](https://github.com/jaap-karssenberg/zim-wiki/wiki/Set-a-dark-theme-and-background). 
+
+
+***
+
+
 This plugin helps you importing and managing themes of the Windows Version of Zim.
 This version only works if Zim is not installed into a system folder like 'Program Files'
 
