@@ -35,6 +35,12 @@ The Zim root directory is referred to as c:\zim below, but will differ depending
 
 9. If desired, uninstall pygi-aio and python if you don't need them for anything else.
 
+### Language support
+
+Enchant comes only with en_* dictionaries.
+
+If Zim fails to load the dictionary for your desired language, download the relevant .dic and .aff files from [LibreOffice](https://github.com/LibreOffice/dictionaries/tree/master) and copy them to the share\enchant\myspell folder of your Zim install. ([source](https://stackoverflow.com/questions/67678516/pyenchant-for-other-languages))
+
 
 
 ## Advice for Zim 0.60 (2014)
