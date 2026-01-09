@@ -21,7 +21,7 @@ Responsive HTML template for exporting Zim Desktop Wiki notebooks that are viewa
 - [Demo](https://scar45.github.io/ResponsivePivot)
 
 ### VectorWiktor
-A Wikipedia-like HTML template for creating static sites with Zim. Not responsive, but neither is Wikipedia.
+A Wikipedia-like (mimicking the "Vector" skin on Wikipedia) HTML template for creating static sites with Zim. Not responsive, but neither was the original Vector Wikipedia skin.
 - [Demo](https://iamhow.com)
 - [Source and instructions](https://github.com/alexivkin/VectorWiktor)
 
