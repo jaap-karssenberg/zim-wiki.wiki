@@ -36,6 +36,23 @@ Most plugins listed below need to be manually copied to the zim plugins folder. 
 * [[Zotero Plugin]]
 * [Textview Preferences](https://omacronides.com/projets/zim-plugin-textview-prefs/) - Adds padding in normal window, just like distraction free does for full screen. 
 
+* [Nick plugins](https://github.com/Nick222?tab=repositories) - all pre-beta:
+Zim-Bad-links
+Zim-Clip-2
+Zim-DitaaEditor-NG
+Zim-Folder-Table
+Zim-Link-Preview
+Zim-New-Table-Editor
+Zim-Recoll-Search
+Zim-Ring-Map
+Zim-Spell-Checker
+Zim-Sublings
+Zim-TimeLine
+Zim-Word-Cloud
+Zim-Zim-Subpages
+Zim-Zotero
+Zim-Zotero-link
+
 ### Tags
 * [[Convert2tags2mail Plugin|Convert2tags2mail-plugin]]
 * [IconTags Plugin](https://github.com/Pl-M/zim-icontags-plugin)
