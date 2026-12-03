@@ -12,8 +12,10 @@ Most plugins listed below need to be manually copied to the zim plugins folder. 
 * [Copy Rich Plugin](https://github.com/e3rd/zim-plugin-copy-rich)
 * [CLI "append" Plugin](https://github.com/Osndok/zim-plugin-append)
 * [[Crypt Selection Plugin]]
+* [Cycle CheckBox State Plugin](https://github.com/TwiggyWan/zim-plugin-cyclecheckbox)
 * [[Due Date Plugin]] - This plugin is now integrated into the Task list plugin
 * [[Firefox Plugin]]
+* [Footnotes Plugin](https://github.com/TwiggyWan/zim-plugin-footnotes)
 * [[Gnome Shell Search Plugin]]
 * [Google Tasks Plugin](https://github.com/e3rd/zim-plugin-googletasks/)
 * [Insert Image from LaTeX](https://github.com/zim-plugins/insert_latex.git)
