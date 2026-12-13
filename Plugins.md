@@ -33,6 +33,7 @@ Most plugins listed below need to be manually copied to the zim plugins folder. 
 * [[Theme Manager (Windows)|Theme-manager-(Windows-Version-of-Zim)]]
 * [[TreeMap Plugin (converted-Text2mindmap-custom-tool)]]
 * [[UML Diagrams Plugin]]
+* [ZimTeaching](https://github.com/Blackpawn73/ZimTeaching) (beta) - HoverEdit previews and edits linked notes, ZimFold folds headings and lists, and ZimSlides presents notebook pages as interactive slides.
 * [[Zotero Plugin]]
 * [Textview Preferences](https://omacronides.com/projets/zim-plugin-textview-prefs/) - Adds padding in normal window, just like distraction free does for full screen. 
 
